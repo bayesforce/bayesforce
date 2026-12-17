@@ -1,0 +1,82 @@
+@import '@fontsource-variable/manrope/wght.css';
+
+:root {
+  --bf-signal-red: #e52329;
+  --bf-accent-text: #c51b21;
+  --bf-graphite: #202124;
+  --bf-warm-white: #faf9f6;
+  --bf-slate-gray: #62666c;
+  --bf-border-gray: #e2e1dd;
+  --bf-surface-ivory: #f0efeb;
+  --bf-font-body: 'Manrope Variable', sans-serif;
+  font-family: var(--bf-font-body);
+  color: var(--bf-graphite);
+  background: var(--bf-warm-white);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  line-height: 1.6;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 2rem;
+}
+
+body {
+  margin: 0;
+  min-width: 20rem;
+}
+
+a {
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--bf-accent-text);
+  outline-offset: 6px;
+}
+
+::selection {
+  color: var(--bf-graphite);
+  background: #e5232926;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
