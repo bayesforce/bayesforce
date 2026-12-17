@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@bayesforce/ui':
+        specifier: 0.1.0
+        version: 0.1.0(svelte@5.61.1)
       '@fontsource-variable/manrope':
         specifier: 5.3.2
         version: 5.3.2
@@ -38,6 +41,12 @@ importers:
         version: 8.4.4(@types/node@24.19.5)
 
 packages:
+
+  '@bayesforce/ui@0.1.0':
+    resolution: {integrity: sha512-ns9F+VJBzuN6Uh8UThJTl7wz8orqH5O4gg6h+gfe3Nrx/YBq5b5ZafkoTcadDSLbiAYScS8bhL2YfPvtThVw2g==, tarball: https://npm.pkg.github.com/download/@bayesforce/ui/0.1.0/68b81b9ddd96912e5aad90cdd8bea1729e084204}
+    engines: {node: '>=24.16.0 <25'}
+    peerDependencies:
+      svelte: ^5.0.0
 
   '@fontsource-variable/manrope@5.3.2':
     resolution: {integrity: sha512-j5bkPIJfdCdwLbeqxTn+/eCWEA5MYDC47nQTQI55OaXT6JfjjeHZpSkFpVsEVHaZC9DU63RITWnw0UDoro6raw==}
@@ -496,6 +505,11 @@ packages:
     resolution: {integrity: sha512-msJxIvYDYcoNL+PJsu+7qmpDWsYmAxTY+2TNYXXF0hzBzBk0BMecOqDOG/EckUoKCuKwObfbugIl8QpqHDXeFA==}
 
 snapshots:
+
+  '@bayesforce/ui@0.1.0(svelte@5.61.1)':
+    dependencies:
+      '@fontsource-variable/manrope': 5.3.2
+      svelte: 5.61.1
 
   '@fontsource-variable/manrope@5.3.2': {}
 

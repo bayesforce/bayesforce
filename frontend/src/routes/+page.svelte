@@ -1,4 +1,7 @@
 <script lang="ts">
+  import '@bayesforce/ui/styles.css';
+  import { Button } from '@bayesforce/ui';
+
   const platforms = [
     {
       name: 'Closer',
@@ -67,6 +70,11 @@
           Our products are designed around the record, the evidence behind a decision, and the
           person responsible for what happens next.
         </p>
+        <div class="intro-action">
+          <Button onclick={() => document.getElementById('products')?.scrollIntoView()}>
+            Explore products
+          </Button>
+        </div>
       </div>
 
       <aside class="launch-note" aria-labelledby="launch-title">
@@ -255,6 +263,10 @@
 
   .approach {
     margin-top: 1rem;
+  }
+
+  .intro-action {
+    margin-top: 2rem;
   }
 
   .launch-note {

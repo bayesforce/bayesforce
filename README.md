@@ -4,6 +4,8 @@ Bayesforce's website currently presents the company and its products ahead of la
 
 ## Run with Docker
 
+The frontend installs `@bayesforce/ui` from GitHub Packages. Authenticate once with `npm login --scope=@bayesforce --auth-type=legacy --registry=https://npm.pkg.github.com` using a token with `read:packages` before building locally or with Docker.
+
 ```sh
 docker compose up --build
 ```
