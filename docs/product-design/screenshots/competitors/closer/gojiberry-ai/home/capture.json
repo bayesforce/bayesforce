@@ -1,0 +1,53 @@
+{
+  "domain": "gojiberry.ai",
+  "workflows": [
+    "01-l2o",
+    "02-e2c"
+  ],
+  "urls": [
+    "https://gojiberry.ai"
+  ],
+  "products": [
+    "closer"
+  ],
+  "url": "https://gojiberry.ai",
+  "page": "home",
+  "id": "gojiberry-ai",
+  "capturedAt": "2026-12-22T16:45:38.579Z",
+  "directory": "closer/gojiberry-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://gojiberry.ai/",
+  "title": "AI Sales Agent for High-Intent Prospects | Gojiberry AI",
+  "heroHeading": "Your AI sales agent finds high-intent prospects and contacts them for you.",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 78,
+      "15px": 12,
+      "14px": 16,
+      "17px": 61,
+      "48px": 1,
+      "16px": 88,
+      "36px": 16,
+      "10px": 3,
+      "24px": 23,
+      "82px": 6,
+      "13px": 3,
+      "9px": 3
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 13568,
+    "visibleImages": 101,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 31
+  },
+  "heroScreenshot": "closer/gojiberry-ai/home/hero.jpg",
+  "fullScreenshot": "closer/gojiberry-ai/home/full.jpg"
+}

@@ -1,0 +1,45 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/trata"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/trata",
+  "page": "companies-trata",
+  "id": "ycombinator-com",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:54:38.193Z",
+  "directory": "investor/ycombinator-com/companies-trata",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/trata",
+  "title": "Trata: AI-powered research desk for hedge funds | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 36,
+      "16px": 80,
+      "13px": 2,
+      "20px": 2
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 2077,
+    "visibleImages": 7,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 11
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-trata/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-trata/full.jpg"
+}

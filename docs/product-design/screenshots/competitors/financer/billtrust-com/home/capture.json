@@ -1,0 +1,53 @@
+{
+  "domain": "billtrust.com",
+  "workflows": [
+    "06-o2c"
+  ],
+  "urls": [
+    "https://www.billtrust.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.billtrust.com",
+  "page": "home",
+  "id": "billtrust-com",
+  "capturedAt": "2026-12-22T16:48:51.631Z",
+  "directory": "financer/billtrust-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.billtrust.com/",
+  "title": "Start Generating Cash with AI-powered Accounts Receivable (AR) Software | Billtrust",
+  "heroHeading": "THE CASH GENERATION PLATFORM",
+  "observations": {
+    "fontFamily": "Inter, Arial, sans-serif",
+    "bodySize": "14.5px",
+    "typeSizes": {
+      "14.5px": 58,
+      "13.5938px": 17,
+      "108.75px": 1,
+      "23.5625px": 5,
+      "54.375px": 2,
+      "18.125px": 7,
+      "72.5px": 2,
+      "21.75px": 1,
+      "43.5px": 2,
+      "58px": 4,
+      "16.3125px": 2,
+      "39.875px": 3,
+      "13.12px": 1
+    },
+    "background": "rgb(246, 242, 234)",
+    "height": 12072,
+    "visibleImages": 45,
+    "videos": 0,
+    "tabControls": 4,
+    "headingCount": 18
+  },
+  "heroScreenshot": "financer/billtrust-com/home/hero.jpg",
+  "fullScreenshot": "financer/billtrust-com/home/full.jpg"
+}

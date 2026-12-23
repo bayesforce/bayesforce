@@ -1,0 +1,46 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/lato"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/lato",
+  "page": "companies-lato",
+  "id": "ycombinator-com",
+  "name": "LATO (YC profile)",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:55:18.349Z",
+  "directory": "investor/ycombinator-com/companies-lato",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/lato",
+  "title": "LATO: Predict how market participants behave | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 36,
+      "16px": 54,
+      "13px": 2,
+      "20px": 3
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 2675,
+    "visibleImages": 8,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 5
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-lato/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-lato/full.jpg"
+}

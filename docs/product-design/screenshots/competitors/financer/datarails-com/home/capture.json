@@ -1,0 +1,49 @@
+{
+  "domain": "datarails.com",
+  "workflows": [
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.datarails.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.datarails.com",
+  "page": "home",
+  "id": "datarails-com",
+  "capturedAt": "2026-12-22T16:51:00.270Z",
+  "directory": "financer/datarails-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.datarails.com/",
+  "title": "Datarails FinanceOS: Trusted AI for Finance Teams - Datarails",
+  "heroHeading": "Finally, a Finance Platform Built Around Your Team.",
+  "observations": {
+    "fontFamily": "Poppins, serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "18px": 6,
+      "14px": 122,
+      "16px": 19,
+      "15px": 9,
+      "13px": 2,
+      "28px": 1,
+      "48px": 8,
+      "32px": 3,
+      "12px": 4
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 10395,
+    "visibleImages": 59,
+    "videos": 0,
+    "tabControls": 28,
+    "headingCount": 16
+  },
+  "heroScreenshot": "financer/datarails-com/home/hero.jpg",
+  "fullScreenshot": "financer/datarails-com/home/full.jpg"
+}

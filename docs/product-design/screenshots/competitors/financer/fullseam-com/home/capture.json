@@ -1,0 +1,56 @@
+{
+  "domain": "fullseam.com",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://fullseam.com",
+    "https://fullseam.com/solutions/cash-application",
+    "https://fullseam.com/solutions/close-management"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://fullseam.com",
+  "page": "home",
+  "id": "fullseam-com",
+  "capturedAt": "2026-12-22T16:47:02.801Z",
+  "directory": "financer/fullseam-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://fullseam.com/",
+  "title": "FullSeam — Make your ERP AI-native, without replacing it",
+  "heroHeading": "Make your ERP AI-native. Without replacing it.",
+  "observations": {
+    "fontFamily": "Geist, Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 31,
+      "15px": 37,
+      "14px": 5,
+      "72px": 1,
+      "20px": 10,
+      "11px": 6,
+      "56px": 6,
+      "24px": 4,
+      "13px": 2,
+      "18px": 5,
+      "15.5px": 5
+    },
+    "background": "rgb(244, 243, 238)",
+    "height": 8605,
+    "visibleImages": 38,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 19
+  },
+  "heroScreenshot": "financer/fullseam-com/home/hero.jpg",
+  "fullScreenshot": "financer/fullseam-com/home/full.jpg"
+}

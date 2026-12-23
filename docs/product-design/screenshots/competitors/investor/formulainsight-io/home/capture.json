@@ -1,0 +1,46 @@
+{
+  "domain": "formulainsight.io",
+  "urls": [
+    "https://www.formulainsight.io/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.formulainsight.io/",
+  "page": "home",
+  "id": "formulainsight-io",
+  "name": "Formula Insight",
+  "discovery": "yc-local-index",
+  "capturedAt": "2026-12-22T16:56:01.678Z",
+  "directory": "investor/formulainsight-io/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.formulainsight.io/",
+  "title": "Formula Insight",
+  "heroHeading": "Manage, query, and analyze Hedge Fund models",
+  "observations": {
+    "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14.4px": 1,
+      "72px": 1,
+      "19.2px": 1,
+      "16px": 1
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 1326,
+    "visibleImages": 2,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 1
+  },
+  "heroScreenshot": "investor/formulainsight-io/home/hero.jpg",
+  "fullScreenshot": "investor/formulainsight-io/home/full.jpg"
+}

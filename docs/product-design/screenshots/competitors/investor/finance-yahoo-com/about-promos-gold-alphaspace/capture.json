@@ -1,0 +1,49 @@
+{
+  "domain": "finance.yahoo.com",
+  "urls": [
+    "https://finance.yahoo.com/about/promos/gold/alphaspace/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://finance.yahoo.com/about/promos/gold/alphaspace/",
+  "page": "about-promos-gold-alphaspace",
+  "id": "finance-yahoo-com",
+  "name": "Yahoo Finance AlphaSpace",
+  "discovery": "current-public-marketing-url",
+  "capturedAt": "2026-12-22T16:57:55.082Z",
+  "directory": "investor/finance-yahoo-com/about-promos-gold-alphaspace",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "unavailable",
+  "httpStatus": 404,
+  "finalUrl": "https://finance.yahoo.com/?err=404",
+  "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "\"GT America\", Arial, sans-serif",
+    "bodySize": "14px",
+    "typeSizes": {
+      "14px": 303,
+      "32px": 1,
+      "12px": 100,
+      "18px": 6,
+      "16px": 27,
+      "24px": 1,
+      "20px": 48
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 10645,
+    "visibleImages": 56,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 76
+  },
+  "heroScreenshot": "investor/finance-yahoo-com/about-promos-gold-alphaspace/hero.jpg",
+  "fullScreenshot": "investor/finance-yahoo-com/about-promos-gold-alphaspace/full.jpg"
+}

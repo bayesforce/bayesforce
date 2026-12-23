@@ -1,0 +1,55 @@
+{
+  "domain": "mobyanalytics.com",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.mobyanalytics.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.mobyanalytics.com",
+  "page": "home",
+  "id": "mobyanalytics-com",
+  "capturedAt": "2026-12-22T16:47:51.210Z",
+  "directory": "financer/mobyanalytics-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.mobyanalytics.com/",
+  "title": "Moby Analytics | AI built for auditors and financial advisors, right inside Excel",
+  "heroHeading": "AI for auditors and financial advisors, inside Excel",
+  "observations": {
+    "fontFamily": "Inter, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 27,
+      "15px": 21,
+      "14px": 14,
+      "60px": 1,
+      "13px": 3,
+      "48px": 1,
+      "20px": 1,
+      "12px": 3,
+      "30px": 3,
+      "52px": 3,
+      "18px": 1,
+      "11px": 15
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 6139,
+    "visibleImages": 10,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 16
+  },
+  "heroScreenshot": "financer/mobyanalytics-com/home/hero.jpg",
+  "fullScreenshot": "financer/mobyanalytics-com/home/full.jpg"
+}

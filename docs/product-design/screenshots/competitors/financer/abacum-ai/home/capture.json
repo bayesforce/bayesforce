@@ -1,0 +1,50 @@
+{
+  "domain": "abacum.ai",
+  "workflows": [
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.abacum.ai"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.abacum.ai",
+  "page": "home",
+  "id": "abacum-ai",
+  "capturedAt": "2026-12-22T16:51:39.036Z",
+  "directory": "financer/abacum-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.abacum.ai/",
+  "title": "Abacum | The AI-native business planning platform",
+  "heroHeading": "AI-native business planning you can trust, so you can drive the business",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 225,
+      "15px": 9,
+      "14px": 55,
+      "56px": 1,
+      "20px": 6,
+      "16px": 39,
+      "48px": 7,
+      "36px": 5,
+      "27px": 1,
+      "10px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 11422,
+    "visibleImages": 117,
+    "videos": 4,
+    "tabControls": 0,
+    "headingCount": 13
+  },
+  "heroScreenshot": "financer/abacum-ai/home/hero.jpg",
+  "fullScreenshot": "financer/abacum-ai/home/full.jpg"
+}

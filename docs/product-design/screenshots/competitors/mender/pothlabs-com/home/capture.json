@@ -1,0 +1,45 @@
+{
+  "domain": "pothlabs.com",
+  "workflows": [
+    "03-c2r"
+  ],
+  "urls": [
+    "https://pothlabs.com"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://pothlabs.com",
+  "page": "home",
+  "id": "pothlabs-com",
+  "capturedAt": "2026-12-22T16:46:36.828Z",
+  "directory": "mender/pothlabs-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://pothlabs.com/",
+  "title": "AI Customer Intelligence Platform | Poth Labs",
+  "heroHeading": "When your data can’t answer, Poth asks.",
+  "observations": {
+    "fontFamily": "notoSans, \"notoSans Fallback\", system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 5,
+      "14px": 10,
+      "44px": 1,
+      "32px": 1,
+      "12px": 3
+    },
+    "background": "oklch(1 0 0)",
+    "height": 1478,
+    "visibleImages": 2,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 2
+  },
+  "heroScreenshot": "mender/pothlabs-com/home/hero.jpg",
+  "fullScreenshot": "mender/pothlabs-com/home/full.jpg"
+}

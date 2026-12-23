@@ -1,0 +1,49 @@
+{
+  "domain": "keye.co",
+  "urls": [
+    "https://www.keye.co/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.keye.co/",
+  "page": "home",
+  "id": "keye-co",
+  "discovery": "yc-directory",
+  "capturedAt": "2026-12-22T16:54:17.158Z",
+  "directory": "investor/keye-co/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.keye.co/",
+  "title": "Keye: AI-powered due diligence",
+  "heroHeading": "Built by Investors. Engineered for Alpha.",
+  "observations": {
+    "fontFamily": "Generalsans, Arial, sans-serif",
+    "bodySize": "18px",
+    "typeSizes": {
+      "18px": 27,
+      "90px": 1,
+      "20px": 11,
+      "56px": 5,
+      "24px": 8,
+      "36px": 4,
+      "115.2px": 3,
+      "64px": 1
+    },
+    "background": "rgb(22, 27, 44)",
+    "height": 7873,
+    "visibleImages": 18,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 16
+  },
+  "heroScreenshot": "investor/keye-co/home/hero.jpg",
+  "fullScreenshot": "investor/keye-co/home/full.jpg"
+}

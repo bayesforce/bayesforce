@@ -1,0 +1,54 @@
+{
+  "domain": "vantedgeai.com",
+  "urls": [
+    "https://www.vantedgeai.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.vantedgeai.com/",
+  "page": "home",
+  "id": "vantedgeai-com",
+  "name": "VantedgeAI",
+  "discovery": "yc-local-index",
+  "capturedAt": "2026-12-22T16:55:08.125Z",
+  "directory": "investor/vantedgeai-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://fundos.vantedgeai.com/",
+  "title": "FundOS by Vantedge | Your fund, continuously current",
+  "heroHeading": "Your fund, continuously current.",
+  "observations": {
+    "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "18px": 13,
+      "14px": 18,
+      "12px": 17,
+      "103.68px": 1,
+      "20px": 10,
+      "15px": 5,
+      "11px": 7,
+      "16px": 11,
+      "56px": 7,
+      "25px": 2,
+      "13px": 9,
+      "68px": 1
+    },
+    "background": "rgb(245, 247, 243)",
+    "height": 7607,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 35
+  },
+  "heroScreenshot": "investor/vantedgeai-com/home/hero.jpg",
+  "fullScreenshot": "investor/vantedgeai-com/home/full.jpg"
+}

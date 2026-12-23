@@ -1,0 +1,53 @@
+{
+  "domain": "getbalance.ai",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://getbalance.ai"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://getbalance.ai",
+  "page": "home",
+  "id": "getbalance-ai",
+  "capturedAt": "2026-12-22T16:47:31.750Z",
+  "directory": "financer/getbalance-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://getbalance.ai/",
+  "title": "Balance | Accounting firm with its own AI, UK and Denmark",
+  "heroHeading": "The finance partner that scales with you",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "13.5px": 2,
+      "12px": 17,
+      "17px": 66,
+      "13px": 7,
+      "28px": 17,
+      "15px": 18,
+      "72px": 1,
+      "22px": 10,
+      "48px": 6,
+      "16px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 6938,
+    "visibleImages": 42,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 26
+  },
+  "heroScreenshot": "financer/getbalance-ai/home/hero.jpg",
+  "fullScreenshot": "financer/getbalance-ai/home/full.jpg"
+}

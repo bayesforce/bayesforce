@@ -1,0 +1,69 @@
+{
+  "domain": "upsolve.ai",
+  "workflows": [
+    "09-d2i",
+    "10-a2e"
+  ],
+  "urls": [
+    "https://upsolve.ai"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://upsolve.ai",
+  "page": "home",
+  "id": "upsolve-ai",
+  "capturedAt": "2026-12-22T16:52:24.958Z",
+  "directory": "seeker/upsolve-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://upsolve.ai/",
+  "title": "Upsolve AI - Deploy Accurate and Trusted Data Agents, Anywhere.",
+  "heroHeading": "AGENT STUDIO FOR DATA TEAMS",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 71,
+      "14px": 35,
+      "11px": 60,
+      "54px": 3,
+      "17px": 5,
+      "22px": 5,
+      "10px": 56,
+      "9.54px": 10,
+      "8px": 65,
+      "7px": 17,
+      "9.23px": 1,
+      "7.69px": 4,
+      "6.92px": 8,
+      "8.46px": 3,
+      "40px": 6,
+      "9px": 40,
+      "10.37px": 11,
+      "48px": 5,
+      "18px": 10,
+      "7.78px": 6,
+      "11.78px": 5,
+      "32px": 4,
+      "8.64px": 1,
+      "11.24px": 7,
+      "13px": 37,
+      "20px": 2,
+      "15px": 5,
+      "44px": 1
+    },
+    "background": "rgb(250, 250, 246)",
+    "height": 8983,
+    "visibleImages": 67,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 26
+  },
+  "heroScreenshot": "seeker/upsolve-ai/home/hero.jpg",
+  "fullScreenshot": "seeker/upsolve-ai/home/full.jpg"
+}

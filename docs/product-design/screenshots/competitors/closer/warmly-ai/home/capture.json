@@ -1,0 +1,46 @@
+{
+  "domain": "warmly.ai",
+  "workflows": [
+    "01-l2o",
+    "02-e2c"
+  ],
+  "urls": [
+    "https://www.warmly.ai"
+  ],
+  "products": [
+    "closer"
+  ],
+  "url": "https://www.warmly.ai",
+  "page": "home",
+  "id": "warmly-ai",
+  "capturedAt": "2026-12-22T16:45:23.837Z",
+  "directory": "closer/warmly-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.warmly.ai/",
+  "title": "Warmly — Autonomous Revenue Agents for B2B GTM",
+  "heroHeading": "Generate 3x More Qualified Pipeline",
+  "observations": {
+    "fontFamily": "Inter, sans-serif",
+    "bodySize": "14.4px",
+    "typeSizes": {
+      "14px": 29,
+      "13.968px": 47,
+      "47.952px": 9,
+      "36px": 1,
+      "13.008px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 9516,
+    "visibleImages": 79,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 10
+  },
+  "heroScreenshot": "closer/warmly-ai/home/hero.jpg",
+  "fullScreenshot": "closer/warmly-ai/home/full.jpg"
+}

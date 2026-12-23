@@ -1,0 +1,61 @@
+{
+  "domain": "ledgerup.ai",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.ledgerup.ai"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.ledgerup.ai",
+  "page": "home",
+  "id": "ledgerup-ai",
+  "capturedAt": "2026-12-22T16:47:51.909Z",
+  "directory": "financer/ledgerup-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "consent": "Rejected optional cookies",
+  "finalUrl": "https://www.ledgerup.ai/",
+  "title": "LedgerUp: AI Agents for Manual AR Work | Meet Ari",
+  "heroHeading": "Turns contracts & invoices into collected cash",
+  "observations": {
+    "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 106,
+      "14px": 71,
+      "64px": 1,
+      "11px": 8,
+      "12px": 37,
+      "40px": 6,
+      "36px": 1,
+      "46px": 2,
+      "49px": 1,
+      "24px": 1,
+      "10px": 7,
+      "43px": 6,
+      "18px": 12,
+      "20px": 4,
+      "13px": 4,
+      "50px": 1,
+      "15px": 1
+    },
+    "background": "rgb(251, 253, 246)",
+    "height": 14222,
+    "visibleImages": 40,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 38
+  },
+  "heroScreenshot": "financer/ledgerup-ai/home/hero.jpg",
+  "fullScreenshot": "financer/ledgerup-ai/home/full.jpg"
+}

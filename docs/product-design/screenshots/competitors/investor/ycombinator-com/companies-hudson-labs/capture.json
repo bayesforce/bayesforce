@@ -1,0 +1,46 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/hudson-labs"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/hudson-labs",
+  "page": "companies-hudson-labs",
+  "id": "ycombinator-com",
+  "name": "Hudson Labs (formerly Bedrock AI) (YC profile)",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:55:48.753Z",
+  "directory": "investor/ycombinator-com/companies-hudson-labs",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/hudson-labs",
+  "title": "Hudson Labs (formerly Bedrock AI): AI-powered equity research software | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 33,
+      "16px": 105,
+      "13px": 2,
+      "20px": 2
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 2047,
+    "visibleImages": 9,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 5
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-hudson-labs/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-hudson-labs/full.jpg"
+}

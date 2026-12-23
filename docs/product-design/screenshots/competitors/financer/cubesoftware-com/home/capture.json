@@ -1,0 +1,63 @@
+{
+  "domain": "cubesoftware.com",
+  "workflows": [
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.cubesoftware.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.cubesoftware.com",
+  "page": "home",
+  "id": "cubesoftware-com",
+  "capturedAt": "2026-12-22T16:51:13.133Z",
+  "directory": "financer/cubesoftware-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.cubesoftware.com/",
+  "title": "Agentic FP&A Platform | Cube",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "\"Source Sans 3\", \"Source Sans Pro\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 123,
+      "13px": 4,
+      "12px": 18,
+      "12.5px": 7,
+      "60px": 2,
+      "19px": 1,
+      "56px": 2,
+      "18px": 5,
+      "21px": 3,
+      "15.5px": 3,
+      "46px": 1,
+      "44px": 1,
+      "24px": 4,
+      "15px": 45,
+      "52px": 1,
+      "42px": 1,
+      "17px": 2,
+      "50px": 1,
+      "34px": 1,
+      "58px": 1,
+      "22px": 1,
+      "10.5px": 5,
+      "11px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 9513,
+    "visibleImages": 39,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 13
+  },
+  "heroScreenshot": "financer/cubesoftware-com/home/hero.jpg",
+  "fullScreenshot": "financer/cubesoftware-com/home/full.jpg"
+}

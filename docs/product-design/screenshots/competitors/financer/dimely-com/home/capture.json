@@ -1,0 +1,64 @@
+{
+  "domain": "dimely.com",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://dimely.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://dimely.com",
+  "page": "home",
+  "id": "dimely-com",
+  "capturedAt": "2026-12-22T16:47:54.464Z",
+  "directory": "financer/dimely-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://dimely.com/",
+  "title": "Revenue Automation & Validation for B2B | Clean Revenue with Dimely",
+  "heroHeading": "Turn Contracts into Clean Revenue",
+  "observations": {
+    "fontFamily": "Inter, system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 58,
+      "18px": 79,
+      "76px": 1,
+      "24px": 1,
+      "11px": 26,
+      "9.5px": 3,
+      "10px": 5,
+      "12px": 9,
+      "10.5px": 6,
+      "9px": 1,
+      "13.5px": 4,
+      "14px": 31,
+      "42px": 10,
+      "13px": 8,
+      "26px": 3,
+      "15px": 8,
+      "36px": 1,
+      "14.5px": 1,
+      "11.5px": 6,
+      "15.5px": 1,
+      "48px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 11054,
+    "visibleImages": 75,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 28
+  },
+  "heroScreenshot": "financer/dimely-com/home/hero.jpg",
+  "fullScreenshot": "financer/dimely-com/home/full.jpg"
+}

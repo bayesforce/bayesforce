@@ -1,0 +1,42 @@
+{
+  "domain": "fiscal.ai",
+  "urls": [
+    "https://fiscal.ai/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://fiscal.ai/",
+  "page": "home",
+  "id": "fiscal-ai",
+  "capturedAt": "2026-12-22T16:54:08.847Z",
+  "directory": "investor/fiscal-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "unavailable",
+  "httpStatus": 403,
+  "finalUrl": "https://fiscal.ai/",
+  "title": "403: Forbidden",
+  "heroHeading": "This request was blocked",
+  "observations": {
+    "fontFamily": "Geist, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "24px": 1,
+      "12px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 1000,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 1
+  },
+  "heroScreenshot": "investor/fiscal-ai/home/hero.jpg",
+  "fullScreenshot": "investor/fiscal-ai/home/full.jpg"
+}

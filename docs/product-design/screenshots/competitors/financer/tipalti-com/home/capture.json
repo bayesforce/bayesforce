@@ -1,0 +1,50 @@
+{
+  "domain": "tipalti.com",
+  "workflows": [
+    "05-p2p"
+  ],
+  "urls": [
+    "https://tipalti.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://tipalti.com",
+  "page": "home",
+  "id": "tipalti-com",
+  "capturedAt": "2026-12-22T16:48:07.412Z",
+  "directory": "financer/tipalti-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://tipalti.com/",
+  "title": "Tipalti | Trusted AI, built for finance",
+  "heroHeading": "AI built for finance, without sacrificing control",
+  "observations": {
+    "fontFamily": "Inter, \"Helvetica Neue\", Helvetica, Arial, sans-seriff",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 137,
+      "64px": 10,
+      "18px": 3,
+      "24px": 8,
+      "47.8464px": 5,
+      "48px": 6,
+      "12px": 1,
+      "23.9952px": 7,
+      "14px": 76,
+      "13.008px": 1
+    },
+    "background": "rgb(250, 250, 250)",
+    "height": 6689,
+    "visibleImages": 119,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 32
+  },
+  "heroScreenshot": "financer/tipalti-com/home/hero.jpg",
+  "fullScreenshot": "financer/tipalti-com/home/full.jpg"
+}

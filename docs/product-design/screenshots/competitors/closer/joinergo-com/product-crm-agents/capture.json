@@ -1,0 +1,47 @@
+{
+  "domain": "joinergo.com",
+  "workflows": [
+    "01-l2o",
+    "02-e2c"
+  ],
+  "urls": [
+    "https://joinergo.com",
+    "https://joinergo.com/product/crm-agents"
+  ],
+  "products": [
+    "closer"
+  ],
+  "url": "https://joinergo.com/product/crm-agents",
+  "page": "product-crm-agents",
+  "id": "joinergo-com",
+  "capturedAt": "2026-12-22T16:44:53.865Z",
+  "directory": "closer/joinergo-com/product-crm-agents",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://joinergo.com/product/crm-agents",
+  "title": "CRM Agents - Automated CRM Updates | Ergo",
+  "heroHeading": "Your CRM should already know",
+  "observations": {
+    "fontFamily": "Inter, Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 17,
+      "14px": 24,
+      "48px": 9,
+      "24px": 5,
+      "40px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 9542,
+    "visibleImages": 11,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 15
+  },
+  "heroScreenshot": "closer/joinergo-com/product-crm-agents/hero.jpg",
+  "fullScreenshot": "closer/joinergo-com/product-crm-agents/full.jpg"
+}

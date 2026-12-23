@@ -1,0 +1,48 @@
+{
+  "domain": "datadoghq.com",
+  "workflows": [
+    "10-a2e"
+  ],
+  "urls": [
+    "https://www.datadoghq.com"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://www.datadoghq.com",
+  "page": "home",
+  "id": "datadoghq-com",
+  "capturedAt": "2026-12-22T16:52:53.516Z",
+  "directory": "seeker/datadoghq-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.datadoghq.com/home/",
+  "title": "Autonomous Observability & Security Platform | Datadog",
+  "heroHeading": "Autonomous Observability & Security",
+  "observations": {
+    "fontFamily": "NationalWeb-Book, NationalWeb, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 61,
+      "18px": 9,
+      "80px": 1,
+      "24px": 1,
+      "20px": 9,
+      "60px": 3,
+      "28px": 5,
+      "14px": 218
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 5591,
+    "visibleImages": 21,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 9
+  },
+  "heroScreenshot": "seeker/datadoghq-com/home/hero.jpg",
+  "fullScreenshot": "seeker/datadoghq-com/home/full.jpg"
+}

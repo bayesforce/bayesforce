@@ -1,0 +1,56 @@
+{
+  "domain": "getcoach.com",
+  "workflows": [
+    "02-e2c"
+  ],
+  "urls": [
+    "https://www.getcoach.com"
+  ],
+  "products": [
+    "closer"
+  ],
+  "url": "https://www.getcoach.com",
+  "page": "home",
+  "id": "getcoach-com",
+  "capturedAt": "2026-12-22T16:45:17.196Z",
+  "directory": "closer/getcoach-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.getcoach.com/",
+  "title": "Coach — AI Sales Coach for Field Reps (formerly Coach IA)",
+  "heroHeading": "Train every sales rep like your TOP PERFORMER.",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 23,
+      "16px": 12,
+      "14px": 14,
+      "64px": 7,
+      "18px": 8,
+      "24px": 7,
+      "36px": 3,
+      "19px": 8,
+      "8px": 11,
+      "20px": 4,
+      "18.7px": 1,
+      "12.45px": 1,
+      "16.52px": 1,
+      "16.33px": 1,
+      "19.7px": 20,
+      "10px": 2
+    },
+    "background": "rgb(12, 12, 12)",
+    "height": 9649,
+    "visibleImages": 73,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 10
+  },
+  "heroScreenshot": "closer/getcoach-com/home/hero.jpg",
+  "fullScreenshot": "closer/getcoach-com/home/full.jpg"
+}

@@ -1,0 +1,45 @@
+{
+  "domain": "ziphq.com",
+  "workflows": [
+    "05-p2p"
+  ],
+  "urls": [
+    "https://ziphq.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://ziphq.com",
+  "page": "home",
+  "id": "ziphq-com",
+  "capturedAt": "2026-12-22T16:48:05.126Z",
+  "directory": "financer/ziphq-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://zip.com/",
+  "title": "AI for Procurement | Zip AI Procurement Platform",
+  "heroHeading": "AI for procurement",
+  "observations": {
+    "fontFamily": "Riformall, Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 130,
+      "18px": 33,
+      "68px": 1,
+      "24px": 12,
+      "32px": 11
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 11048,
+    "visibleImages": 149,
+    "videos": 6,
+    "tabControls": 0,
+    "headingCount": 41
+  },
+  "heroScreenshot": "financer/ziphq-com/home/hero.jpg",
+  "fullScreenshot": "financer/ziphq-com/home/full.jpg"
+}

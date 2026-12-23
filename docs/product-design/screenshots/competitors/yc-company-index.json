@@ -1,0 +1,413 @@
+{
+  "note": "Discovery metadata from the user-provided local YC explorer. Cached status is not current verification; use the captured live page for current positioning.",
+  "companies": [
+    {
+      "name": "Basedash",
+      "domain": "basedash.com",
+      "ycProfile": "https://www.ycombinator.com/companies/basedash",
+      "cachedStatus": "Active",
+      "batch": "S20",
+      "localSource": "yc_companies/basedash/company.yaml"
+    },
+    {
+      "name": "Dataland",
+      "domain": "dataland.io",
+      "ycProfile": "https://www.ycombinator.com/companies/dataland",
+      "cachedStatus": "Active",
+      "batch": "S20",
+      "localSource": "yc_companies/dataland/company.yaml"
+    },
+    {
+      "name": "Finto",
+      "domain": "gofinto.com",
+      "ycProfile": "https://www.ycombinator.com/companies/finto-de",
+      "cachedStatus": "Active",
+      "batch": "S25",
+      "localSource": "yc_companies/finto-de/company.yaml"
+    },
+    {
+      "name": "Dimely",
+      "domain": "dimely.com",
+      "ycProfile": "https://www.ycombinator.com/companies/dimely",
+      "cachedStatus": "Active",
+      "batch": "S24",
+      "localSource": "yc_companies/dimely/company.yaml"
+    },
+    {
+      "name": "finbar",
+      "domain": "finbar.com",
+      "ycProfile": "https://www.ycombinator.com/companies/finbar",
+      "cachedStatus": "Active",
+      "batch": "W25",
+      "localSource": "yc_companies/finbar/company.yaml"
+    },
+    {
+      "name": "MinusX",
+      "domain": "minusx.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/minusx",
+      "cachedStatus": "Active",
+      "batch": "S24",
+      "localSource": "yc_companies/minusx/company.yaml"
+    },
+    {
+      "name": "Dataglade",
+      "domain": "dataglade.com",
+      "ycProfile": "https://www.ycombinator.com/companies/dataglade",
+      "cachedStatus": "Active",
+      "batch": "W23",
+      "localSource": "yc_companies/dataglade/company.yaml"
+    },
+    {
+      "name": "GetDot",
+      "domain": "getdot.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/getdot",
+      "cachedStatus": "Active",
+      "batch": "S21",
+      "localSource": "yc_companies/getdot/company.yaml"
+    },
+    {
+      "name": "Moby Analytics",
+      "domain": "mobyanalytics.com",
+      "ycProfile": "https://www.ycombinator.com/companies/moby-analytics",
+      "cachedStatus": "Active",
+      "batch": "P25",
+      "localSource": "yc_companies/moby-analytics/company.yaml"
+    },
+    {
+      "name": "Abacum",
+      "domain": "abacum.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/abacum",
+      "cachedStatus": "Active",
+      "batch": "W21",
+      "localSource": "yc_companies/abacum/company.yaml"
+    },
+    {
+      "name": "Fini",
+      "domain": "usefini.com",
+      "ycProfile": "https://www.ycombinator.com/companies/fini",
+      "cachedStatus": "Active",
+      "batch": "S22",
+      "localSource": "yc_companies/fini/company.yaml"
+    },
+    {
+      "name": "WithAI",
+      "domain": "withai.co",
+      "ycProfile": "https://www.ycombinator.com/companies/withai",
+      "cachedStatus": "Active",
+      "batch": "P26",
+      "localSource": "yc_companies/withai/company.yaml"
+    },
+    {
+      "name": "Hindsight",
+      "domain": "usehindsight.com",
+      "ycProfile": "https://www.ycombinator.com/companies/hindsight",
+      "cachedStatus": "Active",
+      "batch": "W23",
+      "localSource": "yc_companies/hindsight/company.yaml"
+    },
+    {
+      "name": "Definite",
+      "domain": "usedefinite.com",
+      "ycProfile": "https://www.ycombinator.com/companies/definite",
+      "cachedStatus": "Active",
+      "batch": "S26",
+      "localSource": "yc_companies/definite/company.yaml"
+    },
+    {
+      "name": "Pylon",
+      "domain": "usepylon.com",
+      "ycProfile": "https://www.ycombinator.com/companies/pylon-2",
+      "cachedStatus": "Active",
+      "batch": "W23",
+      "localSource": "yc_companies/pylon-2/company.yaml"
+    },
+    {
+      "name": "Zip",
+      "domain": "ziphq.com",
+      "ycProfile": "https://www.ycombinator.com/companies/zip",
+      "cachedStatus": "Active",
+      "batch": "S20",
+      "localSource": "yc_companies/zip/company.yaml"
+    },
+    {
+      "name": "Lopus",
+      "domain": "lopus.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/lopus",
+      "cachedStatus": "Active",
+      "batch": "W25",
+      "localSource": "yc_companies/lopus/company.yaml"
+    },
+    {
+      "name": "COACH",
+      "domain": "getcoach.com",
+      "ycProfile": "https://www.ycombinator.com/companies/ai-coach",
+      "cachedStatus": "Active",
+      "batch": "S26",
+      "localSource": "yc_companies/ai-coach/company.yaml"
+    },
+    {
+      "name": "Aleph",
+      "domain": "getaleph.com",
+      "ycProfile": "https://www.ycombinator.com/companies/aleph",
+      "cachedStatus": "Active",
+      "batch": "S21",
+      "localSource": "yc_companies/aleph/company.yaml"
+    },
+    {
+      "name": "Cedalio",
+      "domain": "cedalio.com",
+      "ycProfile": "https://www.ycombinator.com/companies/cedalio",
+      "cachedStatus": "Active",
+      "batch": "S23",
+      "localSource": "yc_companies/cedalio/company.yaml"
+    },
+    {
+      "name": "Cohesion",
+      "domain": "cohesionplatform.com",
+      "ycProfile": "https://www.ycombinator.com/companies/cohesion",
+      "cachedStatus": "Active",
+      "batch": "P26",
+      "localSource": "yc_companies/cohesion/company.yaml"
+    },
+    {
+      "name": "Gojiberry AI",
+      "domain": "gojiberry.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/gojiberry-ai",
+      "cachedStatus": "Active",
+      "batch": "P26",
+      "localSource": "yc_companies/gojiberry-ai/company.yaml"
+    },
+    {
+      "name": "VantedgeAI",
+      "domain": "vantedgeai.com",
+      "ycProfile": "https://www.ycombinator.com/companies/vantedgeai",
+      "cachedStatus": "Active",
+      "batch": "W22",
+      "localSource": "yc_companies/vantedgeai/company.yaml"
+    },
+    {
+      "name": "Keye",
+      "domain": "keye.co",
+      "ycProfile": "https://www.ycombinator.com/companies/keye",
+      "cachedStatus": "Active",
+      "batch": "F24",
+      "localSource": "yc_companies/keye/company.yaml"
+    },
+    {
+      "name": "LATO",
+      "domain": "latolabs.io",
+      "ycProfile": "https://www.ycombinator.com/companies/lato",
+      "cachedStatus": "Active",
+      "batch": "S26",
+      "localSource": "yc_companies/lato/company.yaml"
+    },
+    {
+      "name": "Hyperbound",
+      "domain": "hyperbound.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/hyperbound",
+      "cachedStatus": "Active",
+      "batch": "S23",
+      "localSource": "yc_companies/hyperbound/company.yaml"
+    },
+    {
+      "name": "Trata",
+      "domain": "trytrata.com",
+      "ycProfile": "https://www.ycombinator.com/companies/trata",
+      "cachedStatus": "Active",
+      "batch": "W25",
+      "localSource": "yc_companies/trata/company.yaml"
+    },
+    {
+      "name": "Fira",
+      "domain": "firaresearch.com",
+      "ycProfile": "https://www.ycombinator.com/companies/fira",
+      "cachedStatus": "Active",
+      "batch": "W25",
+      "localSource": "yc_companies/fira/company.yaml"
+    },
+    {
+      "name": "FullSeam",
+      "domain": "fullseam.com",
+      "ycProfile": "https://www.ycombinator.com/companies/fullseam",
+      "cachedStatus": "Active",
+      "batch": "W26",
+      "localSource": "yc_companies/fullseam/company.yaml"
+    },
+    {
+      "name": "Kimpton AI",
+      "domain": "kimpton.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/kimpton-ai",
+      "cachedStatus": "Active",
+      "batch": "P26",
+      "localSource": "yc_companies/kimpton-ai/company.yaml"
+    },
+    {
+      "name": "Soria",
+      "domain": "soriaanalytics.com",
+      "ycProfile": "https://www.ycombinator.com/companies/soria",
+      "cachedStatus": "Active",
+      "batch": "P26",
+      "localSource": "yc_companies/soria/company.yaml"
+    },
+    {
+      "name": "Combinely",
+      "domain": "combinely.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/combinely",
+      "cachedStatus": "Active",
+      "batch": "P25",
+      "localSource": "yc_companies/combinely/company.yaml"
+    },
+    {
+      "name": "Tesorio",
+      "domain": "tesorio.com",
+      "ycProfile": "https://www.ycombinator.com/companies/tesorio",
+      "cachedStatus": "Active",
+      "batch": "S15",
+      "localSource": "yc_companies/tesorio/company.yaml"
+    },
+    {
+      "name": "LedgerUp",
+      "domain": "ledgerup.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/ledgerup",
+      "cachedStatus": "Active",
+      "batch": "S24",
+      "localSource": "yc_companies/ledgerup/company.yaml"
+    },
+    {
+      "name": "kater.ai",
+      "domain": "kater.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/kater-ai",
+      "cachedStatus": "Active",
+      "batch": "W24",
+      "localSource": "yc_companies/kater-ai/company.yaml"
+    },
+    {
+      "name": "Poth Labs",
+      "domain": "pothlabs.com",
+      "ycProfile": "https://www.ycombinator.com/companies/poth-labs",
+      "cachedStatus": "Active",
+      "batch": "S26",
+      "localSource": "yc_companies/poth-labs/company.yaml"
+    },
+    {
+      "name": "PromptLoop",
+      "domain": "promptloop.com",
+      "ycProfile": "https://www.ycombinator.com/companies/promptloop",
+      "cachedStatus": "Active",
+      "batch": "W22",
+      "localSource": "yc_companies/promptloop/company.yaml"
+    },
+    {
+      "name": "Upsolve AI",
+      "domain": "upsolve.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/upsolve-ai",
+      "cachedStatus": "Active",
+      "batch": "W24",
+      "localSource": "yc_companies/upsolve-ai/company.yaml"
+    },
+    {
+      "name": "Billow AI Labs",
+      "domain": "thebillow.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/billow-ai-labs",
+      "cachedStatus": "Active",
+      "batch": "S26",
+      "localSource": "yc_companies/billow-ai-labs/company.yaml"
+    },
+    {
+      "name": "Y Combinator",
+      "domain": "ycombinator.com",
+      "ycProfile": "https://www.ycombinator.com/companies/y-combinator",
+      "cachedStatus": "Active",
+      "batch": "null",
+      "localSource": "yc_companies/y-combinator/company.yaml"
+    },
+    {
+      "name": "Meridian Industries",
+      "domain": "mora.com",
+      "ycProfile": "https://www.ycombinator.com/companies/meridian-industries",
+      "cachedStatus": "Active",
+      "batch": "S19",
+      "localSource": "yc_companies/meridian-industries/company.yaml"
+    },
+    {
+      "name": "Ergo",
+      "domain": "joinergo.com",
+      "ycProfile": "https://www.ycombinator.com/companies/ergo",
+      "cachedStatus": "Active",
+      "batch": "W25",
+      "localSource": "yc_companies/ergo/company.yaml"
+    },
+    {
+      "name": "Balance",
+      "domain": "getbalance.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/getbalance",
+      "cachedStatus": "Active",
+      "batch": "W26",
+      "localSource": "yc_companies/getbalance/company.yaml"
+    },
+    {
+      "name": "Centralize",
+      "domain": "usecentralize.com",
+      "ycProfile": "https://www.ycombinator.com/companies/centralize",
+      "cachedStatus": "Active",
+      "batch": "W24",
+      "localSource": "yc_companies/centralize/company.yaml"
+    },
+    {
+      "name": "Hudson Labs (formerly Bedrock AI)",
+      "domain": "hudson-labs.com",
+      "ycProfile": "https://www.ycombinator.com/companies/hudson-labs",
+      "cachedStatus": "Active",
+      "batch": "S21",
+      "localSource": "yc_companies/hudson-labs/company.yaml"
+    },
+    {
+      "name": "cloud humans",
+      "domain": "cloudhumans.com",
+      "ycProfile": "https://www.ycombinator.com/companies/cloud-humans",
+      "cachedStatus": "Active",
+      "batch": "W21",
+      "localSource": "yc_companies/cloud-humans/company.yaml"
+    },
+    {
+      "name": "FactIQ",
+      "domain": "factiq.com",
+      "ycProfile": "https://www.ycombinator.com/companies/factiq",
+      "cachedStatus": "Active",
+      "batch": "W23",
+      "localSource": "yc_companies/factiq/company.yaml"
+    },
+    {
+      "name": "Unthread",
+      "domain": "unthread.io",
+      "ycProfile": "https://www.ycombinator.com/companies/unthread",
+      "cachedStatus": "Active",
+      "batch": "S22",
+      "localSource": "yc_companies/unthread/company.yaml"
+    },
+    {
+      "name": "Demodesk",
+      "domain": "demodesk.com",
+      "ycProfile": "https://www.ycombinator.com/companies/demodesk",
+      "cachedStatus": "Active",
+      "batch": "W19",
+      "localSource": "yc_companies/demodesk/company.yaml"
+    },
+    {
+      "name": "Cifrato",
+      "domain": "cifrato.ai",
+      "ycProfile": "https://www.ycombinator.com/companies/cifrato",
+      "cachedStatus": "Active",
+      "batch": "W25",
+      "localSource": "yc_companies/cifrato/company.yaml"
+    },
+    {
+      "name": "Formula Insight",
+      "domain": "formulainsight.io",
+      "ycProfile": "https://www.ycombinator.com/companies/formula-insight",
+      "cachedStatus": "Active",
+      "batch": "S24",
+      "localSource": "yc_companies/formula-insight/company.yaml"
+    }
+  ]
+}

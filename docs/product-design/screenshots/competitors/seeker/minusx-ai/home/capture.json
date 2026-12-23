@@ -1,0 +1,54 @@
+{
+  "domain": "minusx.ai",
+  "workflows": [
+    "09-d2i",
+    "10-a2e"
+  ],
+  "urls": [
+    "https://minusx.ai"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://minusx.ai",
+  "page": "home",
+  "id": "minusx-ai",
+  "capturedAt": "2026-12-22T16:52:19.243Z",
+  "directory": "seeker/minusx-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://minusx.ai/",
+  "title": "Watchtower by MinusX | Always on watch over your business",
+  "heroHeading": "A swarm of agents, always on watch over your business.",
+  "observations": {
+    "fontFamily": "Inter, system-ui, sans-serif",
+    "bodySize": "17px",
+    "typeSizes": {
+      "30px": 2,
+      "16px": 12,
+      "64px": 1,
+      "18px": 1,
+      "12.5px": 17,
+      "13px": 1,
+      "67.68px": 3,
+      "37.44px": 1,
+      "19px": 1,
+      "17px": 4,
+      "28px": 4,
+      "15px": 2,
+      "20px": 1
+    },
+    "background": "rgb(243, 237, 221)",
+    "height": 3469,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 8
+  },
+  "heroScreenshot": "seeker/minusx-ai/home/hero.jpg",
+  "fullScreenshot": "seeker/minusx-ai/home/full.jpg"
+}

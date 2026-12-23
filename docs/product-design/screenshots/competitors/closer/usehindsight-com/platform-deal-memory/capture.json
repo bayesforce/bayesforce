@@ -1,0 +1,68 @@
+{
+  "domain": "usehindsight.com",
+  "workflows": [
+    "02-e2c"
+  ],
+  "urls": [
+    "https://www.usehindsight.com",
+    "https://www.usehindsight.com/platform/deal-memory"
+  ],
+  "products": [
+    "closer"
+  ],
+  "url": "https://www.usehindsight.com/platform/deal-memory",
+  "page": "platform-deal-memory",
+  "id": "usehindsight-com",
+  "capturedAt": "2026-12-22T16:45:09.488Z",
+  "directory": "closer/usehindsight-com/platform-deal-memory",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.usehindsight.com/platform#deal-memory",
+  "title": "Platform | Hindsight",
+  "heroHeading": "A GTM platform that learns from every deal.",
+  "observations": {
+    "fontFamily": "Sora, \"Sora Fallback\", sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 56,
+      "14px": 46,
+      "70px": 1,
+      "17px": 8,
+      "18px": 4,
+      "48px": 6,
+      "8.496px": 10,
+      "12.5px": 2,
+      "13.5px": 4,
+      "13px": 5,
+      "15.5px": 1,
+      "11.21px": 4,
+      "18.29px": 4,
+      "9.676px": 5,
+      "10.03px": 6,
+      "11.8px": 6,
+      "15px": 4,
+      "10px": 2,
+      "10.5px": 6,
+      "8px": 6,
+      "7.5px": 6,
+      "11px": 6,
+      "56px": 1,
+      "28px": 2,
+      "50px": 1,
+      "12px": 6,
+      "52px": 1
+    },
+    "background": "rgb(248, 250, 253)",
+    "height": 8510,
+    "visibleImages": 64,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 27
+  },
+  "heroScreenshot": "closer/usehindsight-com/platform-deal-memory/hero.jpg",
+  "fullScreenshot": "closer/usehindsight-com/platform-deal-memory/full.jpg"
+}

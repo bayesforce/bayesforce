@@ -1,0 +1,49 @@
+{
+  "domain": "joinergo.com",
+  "workflows": [
+    "01-l2o",
+    "02-e2c"
+  ],
+  "urls": [
+    "https://joinergo.com",
+    "https://joinergo.com/product/crm-agents"
+  ],
+  "products": [
+    "closer"
+  ],
+  "url": "https://joinergo.com",
+  "page": "home",
+  "id": "joinergo-com",
+  "capturedAt": "2026-12-22T16:44:53.846Z",
+  "directory": "closer/joinergo-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://joinergo.com/",
+  "title": "Ergo | AI Revenue Infrastructure for Sales Teams",
+  "heroHeading": "A Pipeline You Can Actually Trust",
+  "observations": {
+    "fontFamily": "Inter, Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 27,
+      "14px": 31,
+      "72px": 1,
+      "48px": 6,
+      "32px": 3,
+      "20px": 3,
+      "40px": 3
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 8516,
+    "visibleImages": 45,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 16
+  },
+  "heroScreenshot": "closer/joinergo-com/home/hero.jpg",
+  "fullScreenshot": "closer/joinergo-com/home/full.jpg"
+}

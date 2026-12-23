@@ -1,0 +1,53 @@
+{
+  "domain": "fintool.com",
+  "urls": [
+    "https://www.fintool.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.fintool.com/",
+  "page": "home",
+  "id": "fintool-com",
+  "discovery": "yc-directory-acquired",
+  "capturedAt": "2026-12-22T16:54:27.978Z",
+  "directory": "investor/fintool-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.microsoft.com/en-us/microsoft-365",
+  "title": "Microsoft 365 for Individuals: Subscription for Productivity Apps",
+  "heroHeading": "The apps you know go further with Copilot",
+  "observations": {
+    "fontFamily": "\"Segoe UI Variable Text\", \"Segoe UI\", segoeui, \"Helvetica Neue\", helvetica, arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 119,
+      "18px": 1,
+      "13px": 2,
+      "14px": 22,
+      "62px": 1,
+      "12px": 25,
+      "15px": 24,
+      "48px": 7,
+      "20px": 4,
+      "32px": 30,
+      "24px": 5,
+      "11px": 114
+    },
+    "background": "rgb(255, 253, 251)",
+    "height": 9980,
+    "visibleImages": 59,
+    "videos": 0,
+    "tabControls": 4,
+    "headingCount": 54
+  },
+  "heroScreenshot": "investor/fintool-com/home/hero.jpg",
+  "fullScreenshot": "investor/fintool-com/home/full.jpg"
+}

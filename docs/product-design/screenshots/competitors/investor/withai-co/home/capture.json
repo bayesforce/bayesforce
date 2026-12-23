@@ -1,0 +1,53 @@
+{
+  "domain": "withai.co",
+  "urls": [
+    "https://withai.co"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://withai.co",
+  "page": "home",
+  "id": "withai-co",
+  "name": "WithAI",
+  "discovery": "yc-local-index",
+  "capturedAt": "2026-12-22T16:55:02.166Z",
+  "directory": "investor/withai-co/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.multiplier.ai/",
+  "title": "Multiplier | AI for Asset Managers",
+  "heroHeading": "AI for asset managers, built with you",
+  "observations": {
+    "fontFamily": "\"IBM Plex Mono\", \"IBM Plex Mono Fallback\", SFMono-Regular, Menlo, monospace",
+    "bodySize": "15px",
+    "typeSizes": {
+      "15px": 36,
+      "12px": 6,
+      "97.92px": 1,
+      "14px": 2,
+      "17px": 1,
+      "62.4px": 1,
+      "27px": 6,
+      "13px": 7,
+      "24.8px": 1,
+      "10px": 1,
+      "11px": 6
+    },
+    "background": "rgb(244, 240, 230)",
+    "height": 3558,
+    "visibleImages": 139,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 9
+  },
+  "heroScreenshot": "investor/withai-co/home/hero.jpg",
+  "fullScreenshot": "investor/withai-co/home/full.jpg"
+}

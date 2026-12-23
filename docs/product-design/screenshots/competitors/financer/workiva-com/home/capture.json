@@ -1,0 +1,42 @@
+{
+  "domain": "workiva.com",
+  "workflows": [
+    "07-r2r"
+  ],
+  "urls": [
+    "https://www.workiva.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.workiva.com",
+  "page": "home",
+  "id": "workiva-com",
+  "capturedAt": "2026-12-22T16:50:27.800Z",
+  "directory": "financer/workiva-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "unavailable",
+  "httpStatus": 403,
+  "finalUrl": "https://www.workiva.com/",
+  "title": "ERROR: The request could not be satisfied",
+  "heroHeading": "403 ERROR",
+  "observations": {
+    "fontFamily": "\"Times New Roman\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "32px": 1,
+      "24px": 1
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 1000,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 2
+  },
+  "heroScreenshot": "financer/workiva-com/home/hero.jpg",
+  "fullScreenshot": "financer/workiva-com/home/full.jpg"
+}

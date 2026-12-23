@@ -1,0 +1,46 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/cohesion"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/cohesion",
+  "page": "companies-cohesion",
+  "id": "ycombinator-com",
+  "name": "Cohesion (YC profile)",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:55:07.187Z",
+  "directory": "investor/ycombinator-com/companies-cohesion",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/cohesion",
+  "title": "Cohesion: Modern Intelligence for Finance | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 33,
+      "16px": 52,
+      "13px": 2,
+      "20px": 4
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 2012,
+    "visibleImages": 7,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 5
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-cohesion/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-cohesion/full.jpg"
+}

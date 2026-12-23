@@ -1,82 +1,60 @@
-@import '@fontsource-variable/manrope/wght.css';
+@import '@fontsource-variable/instrument-sans/wght.css';
 
 :root {
+  --bf-warm-white: #fdfdfc;
+  --bf-graphite: #202124;
   --bf-signal-red: #e52329;
   --bf-accent-text: #c51b21;
-  --bf-graphite: #202124;
-  --bf-warm-white: #faf9f6;
   --bf-slate-gray: #62666c;
-  --bf-border-gray: #e2e1dd;
-  --bf-surface-ivory: #f0efeb;
-  --bf-font-body: 'Manrope Variable', sans-serif;
+  --bf-soft-red: #f7aaa6;
+  --bf-border-gray: #e7e7e4;
+  --bf-surface-ivory: #f6f6f4;
+  --bf-font-body: 'Instrument Sans Variable', sans-serif;
+  --bf-type-hero: 4rem;
+  --bf-type-section: 2.75rem;
+  --bf-type-title: 1.5rem;
+  --bf-type-lead: 1.25rem;
+  --bf-type-body: 1.125rem;
+  --bf-type-support: 1rem;
   font-family: var(--bf-font-body);
   color: var(--bf-graphite);
-  background: var(--bf-warm-white);
+  line-height: 1.5;
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  line-height: 1.6;
-  color-scheme: light;
 }
 
-*,
-*::before,
-*::after {
+*, *::before, *::after {
   box-sizing: border-box;
 }
 
 html {
-  scroll-padding-top: 2rem;
+  background: var(--bf-warm-white);
+  scrollbar-gutter: stable;
 }
 
 body {
   margin: 0;
-  min-width: 20rem;
+  font-size: var(--bf-type-body);
+}
+
+button, input, select, textarea {
+  font: inherit;
 }
 
 a {
   color: inherit;
-  -webkit-tap-highlight-color: transparent;
-}
-
-button,
-input {
-  font: inherit;
-}
-
-img,
-svg {
-  display: block;
-  max-width: 100%;
-}
-
-h1,
-h2,
-h3,
-h4,
-p {
-  margin: 0;
+  text-decoration: none;
 }
 
 :focus-visible {
   outline: 2px solid var(--bf-accent-text);
-  outline-offset: 6px;
+  outline-offset: 4px;
 }
 
-::selection {
-  color: var(--bf-graphite);
-  background: #e5232926;
+@media (max-width: 64rem) {
+  :root { --bf-type-hero: 2.5rem; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
-  }
+@media (max-width: 48rem) {
+  :root { --bf-type-section: 2rem; }
 }

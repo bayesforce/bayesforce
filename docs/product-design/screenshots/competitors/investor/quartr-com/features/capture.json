@@ -1,0 +1,43 @@
+{
+  "domain": "quartr.com",
+  "urls": [
+    "https://quartr.com/products/quartr-pro",
+    "https://quartr.com/features"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://quartr.com/features",
+  "page": "features",
+  "id": "quartr-com",
+  "capturedAt": "2026-12-22T16:54:03.897Z",
+  "directory": "investor/quartr-com/features",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "unavailable",
+  "httpStatus": 403,
+  "finalUrl": "https://quartr.com/features",
+  "title": "403: Forbidden",
+  "heroHeading": "This request was blocked",
+  "observations": {
+    "fontFamily": "Geist, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "24px": 1,
+      "12px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 1000,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 1
+  },
+  "heroScreenshot": "investor/quartr-com/features/hero.jpg",
+  "fullScreenshot": "investor/quartr-com/features/full.jpg"
+}

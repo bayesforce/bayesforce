@@ -1,0 +1,51 @@
+{
+  "domain": "anaplan.com",
+  "workflows": [
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.anaplan.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.anaplan.com",
+  "page": "home",
+  "id": "anaplan-com",
+  "capturedAt": "2026-12-22T16:50:43.600Z",
+  "directory": "financer/anaplan-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.anaplan.com/",
+  "title": "Decision Infrastructure for Agentic Enterprises | Anaplan",
+  "heroHeading": "The decision infrastructure for the Agentic Enterprise",
+  "observations": {
+    "fontFamily": "InterVariable, Arial, Futura, \"Helvetica Neue\", Helvetica, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "12px": 1,
+      "16px": 39,
+      "18px": 69,
+      "24px": 5,
+      "60px": 2,
+      "20px": 4,
+      "52px": 5,
+      "22px": 4,
+      "14px": 63,
+      "28px": 1,
+      "13.008px": 2
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 6800,
+    "visibleImages": 101,
+    "videos": 5,
+    "tabControls": 18,
+    "headingCount": 16
+  },
+  "heroScreenshot": "financer/anaplan-com/home/hero.jpg",
+  "fullScreenshot": "financer/anaplan-com/home/full.jpg"
+}

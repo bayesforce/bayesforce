@@ -1,0 +1,51 @@
+{
+  "domain": "stampli.com",
+  "workflows": [
+    "05-p2p"
+  ],
+  "urls": [
+    "https://www.stampli.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.stampli.com",
+  "page": "home",
+  "id": "stampli-com",
+  "capturedAt": "2026-12-22T16:48:17.550Z",
+  "directory": "financer/stampli-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.stampli.com/",
+  "title": "Stampli | Procure-to-Pay Platform for Finance Teams",
+  "heroHeading": "The intelligent Procure-to-Pay platform",
+  "observations": {
+    "fontFamily": "Aeonik, Inter, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 49,
+      "15px": 2,
+      "90px": 1,
+      "22px": 3,
+      "95.5px": 1,
+      "40px": 6,
+      "32px": 7,
+      "64px": 4,
+      "18px": 30,
+      "70px": 1,
+      "14px": 124
+    },
+    "background": "rgb(4, 114, 195)",
+    "height": 9702,
+    "visibleImages": 61,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 27
+  },
+  "heroScreenshot": "financer/stampli-com/home/hero.jpg",
+  "fullScreenshot": "financer/stampli-com/home/full.jpg"
+}

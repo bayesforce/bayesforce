@@ -1,0 +1,47 @@
+{
+  "domain": "kimpton.ai",
+  "urls": [
+    "https://kimpton.ai"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://kimpton.ai",
+  "page": "home",
+  "id": "kimpton-ai",
+  "name": "Kimpton AI",
+  "discovery": "yc-local-index",
+  "capturedAt": "2026-12-22T16:55:28.239Z",
+  "directory": "investor/kimpton-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://kimpton.ai/home",
+  "title": "Kimpton · We build what AI learns from",
+  "heroHeading": "We build what AI learns from.",
+  "observations": {
+    "fontFamily": "Manrope, system-ui, sans-serif, system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 11,
+      "40px": 1,
+      "20px": 6,
+      "16px": 50,
+      "28px": 4
+    },
+    "background": "oklch(1 0 0)",
+    "height": 3653,
+    "visibleImages": 3,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 9
+  },
+  "heroScreenshot": "investor/kimpton-ai/home/hero.jpg",
+  "fullScreenshot": "investor/kimpton-ai/home/full.jpg"
+}

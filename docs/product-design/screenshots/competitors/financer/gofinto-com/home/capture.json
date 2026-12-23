@@ -1,0 +1,52 @@
+{
+  "domain": "gofinto.com",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.gofinto.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.gofinto.com",
+  "page": "home",
+  "id": "gofinto-com",
+  "capturedAt": "2026-12-22T16:46:59.587Z",
+  "directory": "financer/gofinto-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.gofinto.com/",
+  "title": "Finto",
+  "heroHeading": "Invoices in. Journal entries out.",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 54,
+      "14px": 12,
+      "74px": 1,
+      "18px": 24,
+      "16px": 21,
+      "42px": 19,
+      "54px": 3,
+      "72px": 1,
+      "10px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 8329,
+    "visibleImages": 31,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 20
+  },
+  "heroScreenshot": "financer/gofinto-com/home/hero.jpg",
+  "fullScreenshot": "financer/gofinto-com/home/full.jpg"
+}

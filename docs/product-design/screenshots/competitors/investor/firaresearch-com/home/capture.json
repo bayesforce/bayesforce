@@ -1,0 +1,49 @@
+{
+  "domain": "firaresearch.com",
+  "urls": [
+    "https://firaresearch.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://firaresearch.com/",
+  "page": "home",
+  "id": "firaresearch-com",
+  "name": "Fira",
+  "discovery": "yc-local-index",
+  "capturedAt": "2026-12-22T16:55:20.162Z",
+  "directory": "investor/firaresearch-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://firaresearch.com/",
+  "title": "Fira • Financial Research Platform",
+  "heroHeading": "AI Analyst for Finance",
+  "observations": {
+    "fontFamily": "Geist, ui-sans-serif, system-ui",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 16,
+      "30px": 6,
+      "20px": 4,
+      "14px": 25,
+      "12px": 5,
+      "18px": 5,
+      "15px": 3
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 5704,
+    "visibleImages": 10,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 21
+  },
+  "heroScreenshot": "investor/firaresearch-com/home/hero.jpg",
+  "fullScreenshot": "investor/firaresearch-com/home/full.jpg"
+}

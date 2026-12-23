@@ -1,0 +1,52 @@
+{
+  "domain": "alpha-sense.com",
+  "urls": [
+    "https://www.alpha-sense.com",
+    "https://www.alpha-sense.com/platform/",
+    "https://www.alpha-sense.com/solutions/financial-research-platform/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.alpha-sense.com/platform/",
+  "page": "platform",
+  "id": "alpha-sense-com",
+  "capturedAt": "2026-12-22T16:53:27.288Z",
+  "directory": "investor/alpha-sense-com/platform",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.alpha-sense.com/platform/",
+  "title": "Platform | AlphaSense",
+  "heroHeading": "A single integrated platform for a limitless strategic advantage",
+  "observations": {
+    "fontFamily": "Inter, \"Inter Fallback\", Arial, sans-serif, Inter, arial, sans-serif",
+    "bodySize": "17px",
+    "typeSizes": {
+      "18px": 1,
+      "14px": 78,
+      "17px": 88,
+      "72px": 2,
+      "19px": 13,
+      "30px": 2,
+      "36px": 7,
+      "22px": 21,
+      "12px": 12,
+      "48px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 6188,
+    "visibleImages": 28,
+    "videos": 6,
+    "tabControls": 12,
+    "headingCount": 29
+  },
+  "heroScreenshot": "investor/alpha-sense-com/platform/hero.jpg",
+  "fullScreenshot": "investor/alpha-sense-com/platform/full.jpg"
+}

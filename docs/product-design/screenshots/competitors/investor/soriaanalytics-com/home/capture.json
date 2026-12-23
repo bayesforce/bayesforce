@@ -1,0 +1,58 @@
+{
+  "domain": "soriaanalytics.com",
+  "urls": [
+    "https://www.soriaanalytics.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.soriaanalytics.com/",
+  "page": "home",
+  "id": "soriaanalytics-com",
+  "name": "Soria",
+  "discovery": "yc-local-index",
+  "capturedAt": "2026-12-22T16:55:35.661Z",
+  "directory": "investor/soriaanalytics-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.soriaanalytics.com/",
+  "title": "Soria | Healthcare Equity Research & Data Terminal",
+  "heroHeading": "Built for Research",
+  "observations": {
+    "fontFamily": "\"ABC Areal\", system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "15px": 5,
+      "135px": 1,
+      "20px": 4,
+      "16px": 57,
+      "53.28px": 2,
+      "19.3541px": 1,
+      "15.864px": 1,
+      "32.4px": 5,
+      "23.76px": 4,
+      "15.84px": 4,
+      "14.5209px": 39,
+      "41.04px": 3,
+      "92px": 2,
+      "18px": 1,
+      "14px": 1,
+      "11px": 4
+    },
+    "background": "rgb(247, 249, 248)",
+    "height": 7274,
+    "visibleImages": 8,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 14
+  },
+  "heroScreenshot": "investor/soriaanalytics-com/home/hero.jpg",
+  "fullScreenshot": "investor/soriaanalytics-com/home/full.jpg"
+}

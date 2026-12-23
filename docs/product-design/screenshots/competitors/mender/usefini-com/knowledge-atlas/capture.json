@@ -1,0 +1,57 @@
+{
+  "domain": "usefini.com",
+  "workflows": [
+    "03-c2r",
+    "04-r2f"
+  ],
+  "urls": [
+    "https://www.usefini.com",
+    "https://www.usefini.com/knowledge-atlas"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://www.usefini.com/knowledge-atlas",
+  "page": "knowledge-atlas",
+  "id": "usefini-com",
+  "capturedAt": "2026-12-22T16:45:57.476Z",
+  "directory": "mender/usefini-com/knowledge-atlas",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.usefini.com/knowledge-atlas",
+  "title": "Knowledge Atlas: AI-native Knowledge Base | Fini AI",
+  "heroHeading": "The knowledge base that improves itself.",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 63,
+      "14px": 122,
+      "18px": 5,
+      "80px": 1,
+      "16px": 58,
+      "87px": 1,
+      "42px": 7,
+      "46px": 3,
+      "36px": 4,
+      "13px": 1,
+      "22px": 1,
+      "15px": 3,
+      "32px": 1,
+      "50px": 1,
+      "20px": 3
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 10535,
+    "visibleImages": 25,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 16
+  },
+  "heroScreenshot": "mender/usefini-com/knowledge-atlas/hero.jpg",
+  "fullScreenshot": "mender/usefini-com/knowledge-atlas/full.jpg"
+}

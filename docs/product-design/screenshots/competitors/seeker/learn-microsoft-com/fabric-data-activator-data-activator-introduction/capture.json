@@ -1,0 +1,48 @@
+{
+  "domain": "learn.microsoft.com",
+  "workflows": [
+    "10-a2e"
+  ],
+  "urls": [
+    "https://learn.microsoft.com/fabric/data-activator/data-activator-introduction"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://learn.microsoft.com/fabric/data-activator/data-activator-introduction",
+  "page": "fabric-data-activator-data-activator-introduction",
+  "id": "learn-microsoft-com",
+  "capturedAt": "2026-12-22T16:52:43.715Z",
+  "directory": "seeker/learn-microsoft-com/fabric-data-activator-data-activator-introduction",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-introduction",
+  "title": "What is Fabric Activator? - Microsoft Fabric | Microsoft Learn",
+  "heroHeading": "What is Fabric Activator?",
+  "observations": {
+    "fontFamily": "\"Segoe UI\", \"Segoe UI Variable Text\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 154,
+      "14px": 81,
+      "20px": 1,
+      "18px": 2,
+      "40px": 1,
+      "32px": 6,
+      "28px": 8,
+      "12px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 10137,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 16
+  },
+  "heroScreenshot": "seeker/learn-microsoft-com/fabric-data-activator-data-activator-introduction/hero.jpg",
+  "fullScreenshot": "seeker/learn-microsoft-com/fabric-data-activator-data-activator-introduction/full.jpg"
+}

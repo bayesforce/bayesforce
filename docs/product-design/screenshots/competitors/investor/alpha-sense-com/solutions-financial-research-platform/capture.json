@@ -1,0 +1,51 @@
+{
+  "domain": "alpha-sense.com",
+  "urls": [
+    "https://www.alpha-sense.com",
+    "https://www.alpha-sense.com/platform/",
+    "https://www.alpha-sense.com/solutions/financial-research-platform/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.alpha-sense.com/solutions/financial-research-platform/",
+  "page": "solutions-financial-research-platform",
+  "id": "alpha-sense-com",
+  "capturedAt": "2026-12-22T16:53:28.633Z",
+  "directory": "investor/alpha-sense-com/solutions-financial-research-platform",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.alpha-sense.com/solutions/financial-research-platform/",
+  "title": "Financial Research Platform for the World’s Top Firms",
+  "heroHeading": "FINANCIAL RESEARCH PLATFORM",
+  "observations": {
+    "fontFamily": "Inter, \"Inter Fallback\", Arial, sans-serif, Inter, arial, sans-serif",
+    "bodySize": "17px",
+    "typeSizes": {
+      "18px": 1,
+      "14px": 71,
+      "17px": 98,
+      "12px": 11,
+      "48px": 4,
+      "30px": 3,
+      "22px": 22,
+      "19px": 96,
+      "36px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 15540,
+    "visibleImages": 20,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 36
+  },
+  "heroScreenshot": "investor/alpha-sense-com/solutions-financial-research-platform/hero.jpg",
+  "fullScreenshot": "investor/alpha-sense-com/solutions-financial-research-platform/full.jpg"
+}

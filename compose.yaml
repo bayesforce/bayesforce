@@ -1,8 +1,14 @@
 services:
   frontend:
-    build: ./frontend
+    build:
+      context: ./frontend
+      target: development
     ports:
-      - "8080:80"
+      - "8080:5173"
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/static:/app/static
+      - ./frontend/vite.config.ts:/app/vite.config.ts:ro
 
   backend:
     build: ./backend

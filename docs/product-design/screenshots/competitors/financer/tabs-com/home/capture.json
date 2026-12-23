@@ -1,0 +1,51 @@
+{
+  "domain": "tabs.com",
+  "workflows": [
+    "06-o2c"
+  ],
+  "urls": [
+    "https://www.tabs.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.tabs.com",
+  "page": "home",
+  "id": "tabs-com",
+  "capturedAt": "2026-12-22T16:49:07.572Z",
+  "directory": "financer/tabs-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.tabs.com/",
+  "title": "Revenue Automation for B2B: Streamline with Tabs | Tabs",
+  "heroHeading": "Revenue got complex. Your close shouldn’t.",
+  "observations": {
+    "fontFamily": "beausiteClassic, \"beausiteClassic Fallback\", sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 102,
+      "15px": 78,
+      "14px": 9,
+      "72px": 1,
+      "18px": 3,
+      "20px": 13,
+      "48px": 7,
+      "28px": 4,
+      "36px": 3,
+      "12px": 6,
+      "13px": 3
+    },
+    "background": "oklch(0.1602 0.022 230.89)",
+    "height": 10999,
+    "visibleImages": 56,
+    "videos": 0,
+    "tabControls": 3,
+    "headingCount": 26
+  },
+  "heroScreenshot": "financer/tabs-com/home/hero.jpg",
+  "fullScreenshot": "financer/tabs-com/home/full.jpg"
+}

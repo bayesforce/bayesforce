@@ -1,0 +1,49 @@
+{
+  "domain": "ramp.com",
+  "workflows": [
+    "05-p2p"
+  ],
+  "urls": [
+    "https://ramp.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://ramp.com",
+  "page": "home",
+  "id": "ramp-com",
+  "capturedAt": "2026-12-22T16:48:26.321Z",
+  "directory": "financer/ramp-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://ramp.com/",
+  "title": "Spend Management, Corporate Cards & Accounts Payable Solutions | Ramp",
+  "heroHeading": "Time is money. Save both.",
+  "observations": {
+    "fontFamily": "Lausanne, Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 139,
+      "13px": 5,
+      "16px": 79,
+      "64px": 2,
+      "28px": 6,
+      "40px": 1,
+      "24px": 6,
+      "48px": 5,
+      "20px": 1
+    },
+    "background": "lab(100 0 0)",
+    "height": 13938,
+    "visibleImages": 33,
+    "videos": 3,
+    "tabControls": 0,
+    "headingCount": 19
+  },
+  "heroScreenshot": "financer/ramp-com/home/hero.jpg",
+  "fullScreenshot": "financer/ramp-com/home/full.jpg"
+}

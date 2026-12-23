@@ -1,0 +1,57 @@
+{
+  "domain": "cedalio.com",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.cedalio.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.cedalio.com",
+  "page": "home",
+  "id": "cedalio-com",
+  "capturedAt": "2026-12-22T16:46:42.888Z",
+  "directory": "financer/cedalio-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.cedalio.com/",
+  "title": "AI for the Office of the CFO · Accounts payable | Cedalio",
+  "heroHeading": "We put AI to work in finance.",
+  "observations": {
+    "fontFamily": "Urbanist, \"Open Sans\", system-ui, sans-serif",
+    "bodySize": "17px",
+    "typeSizes": {
+      "17px": 26,
+      "15px": 26,
+      "74px": 1,
+      "21.6px": 1,
+      "56px": 6,
+      "28.8px": 3,
+      "18px": 3,
+      "25px": 2,
+      "16px": 2,
+      "14px": 3,
+      "19px": 5,
+      "13px": 4,
+      "24px": 1,
+      "72px": 1
+    },
+    "background": "rgb(254, 248, 241)",
+    "height": 5538,
+    "visibleImages": 19,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 14
+  },
+  "heroScreenshot": "financer/cedalio-com/home/hero.jpg",
+  "fullScreenshot": "financer/cedalio-com/home/full.jpg"
+}

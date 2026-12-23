@@ -1,0 +1,45 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/keye"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/keye",
+  "page": "companies-keye",
+  "id": "ycombinator-com",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:54:34.926Z",
+  "directory": "investor/ycombinator-com/companies-keye",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/keye",
+  "title": "Keye: The Smartest Private Equity Investor | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 35,
+      "16px": 103,
+      "13px": 2,
+      "20px": 4
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 3540,
+    "visibleImages": 13,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 12
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-keye/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-keye/full.jpg"
+}

@@ -1,0 +1,50 @@
+{
+  "domain": "unthread.io",
+  "workflows": [
+    "03-c2r",
+    "04-r2f"
+  ],
+  "urls": [
+    "https://unthread.io",
+    "https://unthread.io/products/automations"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://unthread.io/products/automations",
+  "page": "products-automations",
+  "id": "unthread-io",
+  "capturedAt": "2026-12-22T16:46:26.634Z",
+  "directory": "mender/unthread-io/products-automations",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://unthread.io/products/automations",
+  "title": "Automations | Unthread",
+  "heroHeading": "Vibe Code Your Own Automations",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 32,
+      "14px": 46,
+      "60px": 1,
+      "20px": 1,
+      "16px": 21,
+      "36px": 4,
+      "48px": 2,
+      "18px": 1
+    },
+    "background": "oklch(1 0 0)",
+    "height": 6772,
+    "visibleImages": 31,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 19
+  },
+  "heroScreenshot": "mender/unthread-io/products-automations/hero.jpg",
+  "fullScreenshot": "mender/unthread-io/products-automations/full.jpg"
+}

@@ -1,0 +1,45 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/fintool"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/fintool",
+  "page": "companies-fintool",
+  "id": "ycombinator-com",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:54:43.066Z",
+  "directory": "investor/ycombinator-com/companies-fintool",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/fintool",
+  "title": "Fintool: Financial copilot for institutional investors | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 33,
+      "16px": 45,
+      "13px": 2,
+      "20px": 3
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 1319,
+    "visibleImages": 7,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 5
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-fintool/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-fintool/full.jpg"
+}
