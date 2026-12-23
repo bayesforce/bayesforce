@@ -1,0 +1,43 @@
+{
+  "domain": "dataglade.com",
+  "urls": [
+    "https://dataglade.com"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://dataglade.com",
+  "page": "home",
+  "id": "dataglade-com",
+  "name": "Dataglade",
+  "discovery": "yc-local-index",
+  "capturedAt": "2026-12-22T16:54:51.502Z",
+  "directory": "investor/dataglade-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://dataglade.com/",
+  "title": "Dataglade - Market Intelligence for Peak Performance",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "\"Times New Roman\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 50
+    },
+    "background": "rgb(18, 18, 18)",
+    "height": 4927,
+    "visibleImages": 82,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 0
+  },
+  "heroScreenshot": "investor/dataglade-com/home/hero.jpg",
+  "fullScreenshot": "investor/dataglade-com/home/full.jpg"
+}

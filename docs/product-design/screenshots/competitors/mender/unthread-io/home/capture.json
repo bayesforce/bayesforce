@@ -1,0 +1,55 @@
+{
+  "domain": "unthread.io",
+  "workflows": [
+    "03-c2r",
+    "04-r2f"
+  ],
+  "urls": [
+    "https://unthread.io",
+    "https://unthread.io/products/automations"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://unthread.io",
+  "page": "home",
+  "id": "unthread-io",
+  "capturedAt": "2026-12-22T16:46:18.605Z",
+  "directory": "mender/unthread-io/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://unthread.io/",
+  "title": "Unthread",
+  "heroHeading": "The helpdesk that learns how your company works.",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 37,
+      "14px": 43,
+      "80px": 1,
+      "20px": 2,
+      "16px": 14,
+      "60px": 5,
+      "18px": 15,
+      "36px": 4,
+      "72px": 1,
+      "30px": 3,
+      "24px": 8,
+      "52px": 1,
+      "96px": 1
+    },
+    "background": "oklch(1 0 0)",
+    "height": 13126,
+    "visibleImages": 90,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 22
+  },
+  "heroScreenshot": "mender/unthread-io/home/hero.jpg",
+  "fullScreenshot": "mender/unthread-io/home/full.jpg"
+}

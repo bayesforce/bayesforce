@@ -1,0 +1,44 @@
+{
+  "domain": "workday.com",
+  "workflows": [
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.workday.com/en-us/products/adaptive-planning/overview.html"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.workday.com/en-us/products/adaptive-planning/overview.html",
+  "page": "en-us-products-adaptive-planning-overview-html",
+  "id": "workday-com",
+  "capturedAt": "2026-12-22T16:57:28.244Z",
+  "directory": "financer/workday-com/en-us-products-adaptive-planning-overview-html",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.workday.com/en-us/products/adaptive-planning/overview.html",
+  "title": "Adaptive from Workday: Enterprise Planning Software | Workday US",
+  "heroHeading": "AI-powered planning and analytics",
+  "observations": {
+    "fontFamily": "\"Workday Body\", Arial, Helvetica, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 182,
+      "20px": 5,
+      "14px": 32,
+      "13.3333px": 3
+    },
+    "background": "rgb(246, 245, 241)",
+    "height": 11470,
+    "visibleImages": 45,
+    "videos": 0,
+    "tabControls": 3,
+    "headingCount": 27
+  },
+  "heroScreenshot": "financer/workday-com/en-us-products-adaptive-planning-overview-html/hero.jpg",
+  "fullScreenshot": "financer/workday-com/en-us-products-adaptive-planning-overview-html/full.jpg"
+}

@@ -13,28 +13,30 @@ Use approved Bayesforce tokens, components, and brand assets first. Databricks a
 
 ## Visual system
 
-Use **Manrope Variable** for headings and text, the approved **Instrument Sans** wordmark artwork, and monospace for code or literal technical values. Use one H1, H2s for sections, and H3s for features within a section. Start headings around weight 500–550 with restrained tracking and 1.15–1.3 line height. For prose, start at 1.5–1.75 line height and keep paragraphs to roughly 60–70 characters per line on wide screens.
+Use **Instrument Sans Variable** for headings and text, the approved **Instrument Sans** wordmark artwork, and monospace for code or literal technical values. Use one H1, H2s for sections, and H3s for features within a section. Start headings around weight 500–550 with restrained tracking and 1.15–1.3 line height. For prose, start at 1.5–1.75 line height and keep paragraphs to roughly 60–70 characters per line on wide screens.
 
 | Type role | Wide screens | Narrow screens |
 | --- | --- | --- |
-| Hero heading | 48–64 px | 32–40 px |
-| Section heading | 32–44 px | 26–32 px |
-| Feature heading | 24–32 px | 22–28 px |
-| Lead | 18–24 px | 17–20 px |
-| Body | 16–18 px | 16–18 px |
-| Labels and captions | 14–16 px | 14–16 px |
+| Hero heading | 64 px | 40 px |
+| Section heading | 44 px | 32 px |
+| Feature heading | 24 px | 24 px |
+| Lead | 20 px | 20 px |
+| Body | 18 px | 18 px |
+| Labels and captions | 16 px | 16 px |
 
-Use fluid sizing where it helps the copy wrap naturally. Keep purposeful labels, captions, and controls comfortably readable. Reserve 12 px for incidental metadata as a minimum. If essential screenshot text is too small at the rendered size, recrop the visual and put the explanation in HTML.
+Use this discrete scale for product pages rather than intermediate font sizes. Keep explanatory labels, captions, and controls at least 16px. If essential screenshot text is too small at the rendered size, recrop the visual and put the explanation in HTML.
 
 | Color | Role |
 | --- | --- |
-| Warm White `#faf9f6` | Default reading surface and light text on graphite |
+| Soft White `#fdfdfc` | Primary page background, default reading surface, and light text on graphite |
 | Graphite `#202124` | Primary text and occasional inverse sections |
 | Signal Red `#e52329` | Brand marks and selective emphasis |
 | Accent Red `#c51b21` | Accent text and links on light surfaces |
 | Slate Gray `#62666c` | Supporting text on light surfaces |
 | Ivory `#f0efeb` and Border Gray `#e2e1dd` | Quiet grouping and dividers |
 | Soft Red `#f7aaa6` | Secondary fill for two-tone category pictograms |
+
+Use Soft White from `@bayesforce/ui` as the primary background. The library currently exposes this color as `--bf-warm-white: #fdfdfc`; use that token for consistency.
 
 Keep most surfaces neutral. Pair status and chart colors with labels, and check contrast in each theme and interactive state. Start with spacing steps of 8, 12, 16, 24, 32, 48, 64, and 96 px. Use the smaller steps to group related elements and larger gaps between sections. Favor quiet borders and modest corners. Use consistent 24 px stroke icons for controls and original two-tone pictograms beside category labels. [Website theme tokens](../../frontend/src/lib/styles/theme.css) · [Bayesforce wordmark](../../frontend/static/brand/bayesforce-wordmark.svg)
 
@@ -50,7 +52,7 @@ In IntelliPrism, the wide capture shows how an interface excerpt and its explana
 
 ## Scrollytelling
 
-Use scrollytelling when seeing the workflow change makes it easier to understand. Follow one record through meaningful stages such as opening it, checking its evidence, reviewing a proposed action, and seeing the result. On wide screens, try readable stages beside a sticky preview that updates as each stage comes into view. Keep normal scrolling and provide direct keyboard- and touch-accessible step controls. Use inline stages when space is tight, and make every step understandable with reduced motion. A single well-framed image is often enough for a single decision.
+Use ordinary scrolling to reveal product workflow examples. Follow one record through meaningful stages such as opening it, checking evidence, reviewing an action, and seeing the result. Keep each example visible without a tab selection. The current central frame contains a dotted design brief for the future walkthrough. When it is built, add accessible manual controls and a text equivalent. A single well-framed image is enough for a single decision.
 
 ## Shared UI and quality guardrails
 

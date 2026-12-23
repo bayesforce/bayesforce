@@ -1,0 +1,53 @@
+{
+  "domain": "cloudhumans.com",
+  "workflows": [
+    "03-c2r",
+    "04-r2f"
+  ],
+  "urls": [
+    "https://cloudhumans.com/en"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://cloudhumans.com/en",
+  "page": "en",
+  "id": "cloudhumans-com",
+  "capturedAt": "2026-12-22T16:46:34.539Z",
+  "directory": "mender/cloudhumans-com/en",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://cloudhumans.com/en/",
+  "title": "Cloud Humans",
+  "heroHeading": "Your entire customer service journey, powered by agentic AI.",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 72,
+      "14px": 81,
+      "17.01px": 1,
+      "7.65px": 1,
+      "52px": 1,
+      "18px": 2,
+      "15px": 15,
+      "32px": 6,
+      "16px": 30,
+      "44px": 3,
+      "20px": 2,
+      "48px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 8781,
+    "visibleImages": 96,
+    "videos": 2,
+    "tabControls": 0,
+    "headingCount": 12
+  },
+  "heroScreenshot": "mender/cloudhumans-com/en/hero.jpg",
+  "fullScreenshot": "mender/cloudhumans-com/en/full.jpg"
+}

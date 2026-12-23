@@ -1,0 +1,49 @@
+{
+  "domain": "metaplane.dev",
+  "workflows": [
+    "10-a2e"
+  ],
+  "urls": [
+    "https://www.metaplane.dev"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://www.metaplane.dev",
+  "page": "home",
+  "id": "metaplane-dev",
+  "capturedAt": "2026-12-22T16:53:05.669Z",
+  "directory": "seeker/metaplane-dev/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.metaplane.dev/",
+  "title": "Metaplane by Datadog | Data Observability for Modern Data Teams",
+  "heroHeading": "Be the first to know about data incidents",
+  "observations": {
+    "fontFamily": "Graphik, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 10,
+      "16px": 79,
+      "72px": 1,
+      "20px": 17,
+      "18px": 15,
+      "56px": 3,
+      "48px": 5,
+      "24px": 2,
+      "36px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 9384,
+    "visibleImages": 99,
+    "videos": 0,
+    "tabControls": 5,
+    "headingCount": 34
+  },
+  "heroScreenshot": "seeker/metaplane-dev/home/hero.jpg",
+  "fullScreenshot": "seeker/metaplane-dev/home/full.jpg"
+}

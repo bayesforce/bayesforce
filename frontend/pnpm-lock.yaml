@@ -8,9 +8,9 @@ importers:
 
   .:
     dependencies:
-      '@fontsource-variable/manrope':
-        specifier: 5.3.2
-        version: 5.3.2
+      '@fontsource-variable/instrument-sans':
+        specifier: 5.3.1
+        version: 5.3.1
     devDependencies:
       '@sveltejs/adapter-static':
         specifier: 4.0.1
@@ -39,8 +39,8 @@ importers:
 
 packages:
 
-  '@fontsource-variable/manrope@5.3.2':
-    resolution: {integrity: sha512-j5bkPIJfdCdwLbeqxTn+/eCWEA5MYDC47nQTQI55OaXT6JfjjeHZpSkFpVsEVHaZC9DU63RITWnw0UDoro6raw==}
+  '@fontsource-variable/instrument-sans@5.3.1':
+    resolution: {integrity: sha512-wzGCv+XcXpLmEGHols6perKNHgP9yzf4Qvrr2Q7z10wb2SxAHmYJDsVzXSGhBrabKMalfFHBC0zOIL6MiGkK9A==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -497,7 +497,7 @@ packages:
 
 snapshots:
 
-  '@fontsource-variable/manrope@5.3.2': {}
+  '@fontsource-variable/instrument-sans@5.3.1': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:

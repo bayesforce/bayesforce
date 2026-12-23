@@ -1,0 +1,49 @@
+{
+  "domain": "factiq.com",
+  "urls": [
+    "https://factiq.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://factiq.com/",
+  "page": "home",
+  "id": "factiq-com",
+  "name": "FactIQ",
+  "discovery": "yc-local-index",
+  "capturedAt": "2026-12-22T16:55:57.272Z",
+  "directory": "investor/factiq-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.factiq.com/",
+  "title": "FactIQ · Finance, economy and policy data for AI agents",
+  "heroHeading": "Finance, economy and policy data for AI agents",
+  "observations": {
+    "fontFamily": "Inter, \"Inter Fallback\", Inter, system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 39,
+      "15px": 13,
+      "60px": 1,
+      "18px": 17,
+      "13px": 35,
+      "44px": 7,
+      "17px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 5291,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 12,
+    "headingCount": 14
+  },
+  "heroScreenshot": "investor/factiq-com/home/hero.jpg",
+  "fullScreenshot": "investor/factiq-com/home/full.jpg"
+}

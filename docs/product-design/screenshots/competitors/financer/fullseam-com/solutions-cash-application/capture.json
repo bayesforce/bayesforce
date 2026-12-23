@@ -1,0 +1,55 @@
+{
+  "domain": "fullseam.com",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://fullseam.com",
+    "https://fullseam.com/solutions/cash-application",
+    "https://fullseam.com/solutions/close-management"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://fullseam.com/solutions/cash-application",
+  "page": "solutions-cash-application",
+  "id": "fullseam-com",
+  "capturedAt": "2026-12-22T16:47:04.437Z",
+  "directory": "financer/fullseam-com/solutions-cash-application",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://fullseam.com/solutions/cash-application",
+  "title": "AI Cash Application Software | FullSeam",
+  "heroHeading": "AI cash application that clears your unapplied cash",
+  "observations": {
+    "fontFamily": "Geist, Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 41,
+      "15px": 59,
+      "14px": 5,
+      "11px": 6,
+      "72px": 1,
+      "20px": 13,
+      "56px": 6,
+      "18px": 8,
+      "15.5px": 4,
+      "13px": 1
+    },
+    "background": "rgb(244, 243, 238)",
+    "height": 5700,
+    "visibleImages": 4,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 25
+  },
+  "heroScreenshot": "financer/fullseam-com/solutions-cash-application/hero.jpg",
+  "fullScreenshot": "financer/fullseam-com/solutions-cash-application/full.jpg"
+}

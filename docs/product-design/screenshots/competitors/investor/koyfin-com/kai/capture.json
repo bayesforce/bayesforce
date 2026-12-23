@@ -1,0 +1,50 @@
+{
+  "domain": "koyfin.com",
+  "urls": [
+    "https://www.koyfin.com/kai/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.koyfin.com/kai/",
+  "page": "kai",
+  "id": "koyfin-com",
+  "discovery": "supplementary-investor",
+  "capturedAt": "2026-12-22T16:54:48.844Z",
+  "directory": "investor/koyfin-com/kai",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.koyfin.com/kai/",
+  "title": "Kai: AI Investment Research Assistant | Koyfin",
+  "heroHeading": "Instant answers and analysis.",
+  "observations": {
+    "fontFamily": "AktivGrotesk, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "18px": 39,
+      "14px": 1,
+      "16px": 33,
+      "20px": 1,
+      "88px": 1,
+      "24px": 10,
+      "48px": 8,
+      "60px": 1,
+      "12px": 7
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 9602,
+    "visibleImages": 14,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 14
+  },
+  "heroScreenshot": "investor/koyfin-com/kai/hero.jpg",
+  "fullScreenshot": "investor/koyfin-com/kai/full.jpg"
+}

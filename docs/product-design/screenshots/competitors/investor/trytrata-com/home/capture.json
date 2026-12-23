@@ -1,0 +1,50 @@
+{
+  "domain": "trytrata.com",
+  "urls": [
+    "https://www.trytrata.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.trytrata.com/",
+  "page": "home",
+  "id": "trytrata-com",
+  "discovery": "yc-directory",
+  "capturedAt": "2026-12-22T16:54:20.472Z",
+  "directory": "investor/trytrata-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.trata.com/",
+  "title": "Trata | Buyside Conversations",
+  "heroHeading": "We host conversations that drive public markets.",
+  "observations": {
+    "fontFamily": "Inter, \"Inter Fallback\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 16,
+      "30px": 1,
+      "14.4px": 2,
+      "72px": 1,
+      "20px": 2,
+      "36px": 2,
+      "56px": 1,
+      "14px": 9,
+      "12px": 5
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 4866,
+    "visibleImages": 3,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 4
+  },
+  "heroScreenshot": "investor/trytrata-com/home/hero.jpg",
+  "fullScreenshot": "investor/trytrata-com/home/full.jpg"
+}

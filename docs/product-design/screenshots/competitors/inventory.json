@@ -1,0 +1,2174 @@
+{
+  "source_directory": "bayesforce_ref/docs/workflow-book/workflow-families",
+  "capture_viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "scope": "Every distinct URL linked in the ten workflow-family research files, the five named L2O references, and supplementary investor research platforms. Captures document public page states, including unavailable or gated pages.",
+  "entries": [
+    {
+      "domain": "joinergo.com",
+      "workflows": [
+        "01-l2o",
+        "02-e2c"
+      ],
+      "urls": [
+        "https://joinergo.com",
+        "https://joinergo.com/product/crm-agents"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://joinergo.com",
+      "page": "home",
+      "id": "joinergo-com"
+    },
+    {
+      "domain": "joinergo.com",
+      "workflows": [
+        "01-l2o",
+        "02-e2c"
+      ],
+      "urls": [
+        "https://joinergo.com",
+        "https://joinergo.com/product/crm-agents"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://joinergo.com/product/crm-agents",
+      "page": "product-crm-agents",
+      "id": "joinergo-com"
+    },
+    {
+      "domain": "usehindsight.com",
+      "workflows": [
+        "02-e2c"
+      ],
+      "urls": [
+        "https://www.usehindsight.com",
+        "https://www.usehindsight.com/platform/deal-memory"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://www.usehindsight.com",
+      "page": "home",
+      "id": "usehindsight-com"
+    },
+    {
+      "domain": "usehindsight.com",
+      "workflows": [
+        "02-e2c"
+      ],
+      "urls": [
+        "https://www.usehindsight.com",
+        "https://www.usehindsight.com/platform/deal-memory"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://www.usehindsight.com/platform/deal-memory",
+      "page": "platform-deal-memory",
+      "id": "usehindsight-com"
+    },
+    {
+      "domain": "demodesk.com",
+      "workflows": [
+        "01-l2o",
+        "02-e2c"
+      ],
+      "urls": [
+        "https://demodesk.com",
+        "https://demodesk.com/ai-crew"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://demodesk.com",
+      "page": "home",
+      "id": "demodesk-com"
+    },
+    {
+      "domain": "demodesk.com",
+      "workflows": [
+        "01-l2o",
+        "02-e2c"
+      ],
+      "urls": [
+        "https://demodesk.com",
+        "https://demodesk.com/ai-crew"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://demodesk.com/ai-crew",
+      "page": "ai-crew",
+      "id": "demodesk-com"
+    },
+    {
+      "domain": "usecentralize.com",
+      "workflows": [
+        "02-e2c"
+      ],
+      "urls": [
+        "https://www.usecentralize.com"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://www.usecentralize.com",
+      "page": "home",
+      "id": "usecentralize-com"
+    },
+    {
+      "domain": "getcoach.com",
+      "workflows": [
+        "02-e2c"
+      ],
+      "urls": [
+        "https://www.getcoach.com"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://www.getcoach.com",
+      "page": "home",
+      "id": "getcoach-com"
+    },
+    {
+      "domain": "hyperbound.ai",
+      "workflows": [
+        "02-e2c"
+      ],
+      "urls": [
+        "https://www.hyperbound.ai"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://www.hyperbound.ai",
+      "page": "home",
+      "id": "hyperbound-ai"
+    },
+    {
+      "domain": "warmly.ai",
+      "workflows": [
+        "01-l2o",
+        "02-e2c"
+      ],
+      "urls": [
+        "https://www.warmly.ai"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://www.warmly.ai",
+      "page": "home",
+      "id": "warmly-ai"
+    },
+    {
+      "domain": "gojiberry.ai",
+      "workflows": [
+        "01-l2o",
+        "02-e2c"
+      ],
+      "urls": [
+        "https://gojiberry.ai"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://gojiberry.ai",
+      "page": "home",
+      "id": "gojiberry-ai"
+    },
+    {
+      "domain": "dataland.io",
+      "workflows": [
+        "03-c2r",
+        "04-r2f"
+      ],
+      "urls": [
+        "https://dataland.io"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://dataland.io",
+      "page": "home",
+      "id": "dataland-io"
+    },
+    {
+      "domain": "usefini.com",
+      "workflows": [
+        "03-c2r",
+        "04-r2f"
+      ],
+      "urls": [
+        "https://www.usefini.com",
+        "https://www.usefini.com/knowledge-atlas"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://www.usefini.com",
+      "page": "home",
+      "id": "usefini-com"
+    },
+    {
+      "domain": "usefini.com",
+      "workflows": [
+        "03-c2r",
+        "04-r2f"
+      ],
+      "urls": [
+        "https://www.usefini.com",
+        "https://www.usefini.com/knowledge-atlas"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://www.usefini.com/knowledge-atlas",
+      "page": "knowledge-atlas",
+      "id": "usefini-com"
+    },
+    {
+      "domain": "usepylon.com",
+      "workflows": [
+        "03-c2r",
+        "04-r2f"
+      ],
+      "urls": [
+        "https://www.usepylon.com",
+        "https://www.usepylon.com/ai-agents/assist",
+        "https://www.usepylon.com/ebooks/how-pylon-adopted-agentic-support"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://www.usepylon.com",
+      "page": "home",
+      "id": "usepylon-com"
+    },
+    {
+      "domain": "usepylon.com",
+      "workflows": [
+        "03-c2r",
+        "04-r2f"
+      ],
+      "urls": [
+        "https://www.usepylon.com",
+        "https://www.usepylon.com/ai-agents/assist",
+        "https://www.usepylon.com/ebooks/how-pylon-adopted-agentic-support"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://www.usepylon.com/ai-agents/assist",
+      "page": "ai-agents-assist",
+      "id": "usepylon-com"
+    },
+    {
+      "domain": "usepylon.com",
+      "workflows": [
+        "03-c2r",
+        "04-r2f"
+      ],
+      "urls": [
+        "https://www.usepylon.com",
+        "https://www.usepylon.com/ai-agents/assist",
+        "https://www.usepylon.com/ebooks/how-pylon-adopted-agentic-support"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://www.usepylon.com/ebooks/how-pylon-adopted-agentic-support",
+      "page": "ebooks-how-pylon-adopted-agentic-support",
+      "id": "usepylon-com"
+    },
+    {
+      "domain": "unthread.io",
+      "workflows": [
+        "03-c2r",
+        "04-r2f"
+      ],
+      "urls": [
+        "https://unthread.io",
+        "https://unthread.io/products/automations"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://unthread.io",
+      "page": "home",
+      "id": "unthread-io"
+    },
+    {
+      "domain": "unthread.io",
+      "workflows": [
+        "03-c2r",
+        "04-r2f"
+      ],
+      "urls": [
+        "https://unthread.io",
+        "https://unthread.io/products/automations"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://unthread.io/products/automations",
+      "page": "products-automations",
+      "id": "unthread-io"
+    },
+    {
+      "domain": "cloudhumans.com",
+      "workflows": [
+        "03-c2r",
+        "04-r2f"
+      ],
+      "urls": [
+        "https://cloudhumans.com/en"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://cloudhumans.com/en",
+      "page": "en",
+      "id": "cloudhumans-com"
+    },
+    {
+      "domain": "pothlabs.com",
+      "workflows": [
+        "03-c2r"
+      ],
+      "urls": [
+        "https://pothlabs.com"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://pothlabs.com",
+      "page": "home",
+      "id": "pothlabs-com"
+    },
+    {
+      "domain": "monterey.ai",
+      "workflows": [
+        "03-c2r"
+      ],
+      "urls": [
+        "https://www.monterey.ai"
+      ],
+      "products": [
+        "mender"
+      ],
+      "url": "https://www.monterey.ai",
+      "page": "home",
+      "id": "monterey-ai"
+    },
+    {
+      "domain": "cedalio.com",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.cedalio.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.cedalio.com",
+      "page": "home",
+      "id": "cedalio-com"
+    },
+    {
+      "domain": "thebillow.ai",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.thebillow.ai",
+        "https://www.thebillow.ai/case-studies/bva"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.thebillow.ai",
+      "page": "home",
+      "id": "thebillow-ai"
+    },
+    {
+      "domain": "thebillow.ai",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.thebillow.ai",
+        "https://www.thebillow.ai/case-studies/bva"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.thebillow.ai/case-studies/bva",
+      "page": "case-studies-bva",
+      "id": "thebillow-ai"
+    },
+    {
+      "domain": "gofinto.com",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.gofinto.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.gofinto.com",
+      "page": "home",
+      "id": "gofinto-com"
+    },
+    {
+      "domain": "fullseam.com",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://fullseam.com",
+        "https://fullseam.com/solutions/cash-application",
+        "https://fullseam.com/solutions/close-management"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://fullseam.com",
+      "page": "home",
+      "id": "fullseam-com"
+    },
+    {
+      "domain": "fullseam.com",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://fullseam.com",
+        "https://fullseam.com/solutions/cash-application",
+        "https://fullseam.com/solutions/close-management"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://fullseam.com/solutions/cash-application",
+      "page": "solutions-cash-application",
+      "id": "fullseam-com"
+    },
+    {
+      "domain": "fullseam.com",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://fullseam.com",
+        "https://fullseam.com/solutions/cash-application",
+        "https://fullseam.com/solutions/close-management"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://fullseam.com/solutions/close-management",
+      "page": "solutions-close-management",
+      "id": "fullseam-com"
+    },
+    {
+      "domain": "cifrato.ai",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://cifrato.ai/en"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://cifrato.ai/en",
+      "page": "en",
+      "id": "cifrato-ai"
+    },
+    {
+      "domain": "getbalance.ai",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://getbalance.ai"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://getbalance.ai",
+      "page": "home",
+      "id": "getbalance-ai"
+    },
+    {
+      "domain": "combinely.ai",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.combinely.ai"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.combinely.ai",
+      "page": "home",
+      "id": "combinely-ai"
+    },
+    {
+      "domain": "usedefinite.com",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.usedefinite.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.usedefinite.com",
+      "page": "home",
+      "id": "usedefinite-com"
+    },
+    {
+      "domain": "mobyanalytics.com",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.mobyanalytics.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.mobyanalytics.com",
+      "page": "home",
+      "id": "mobyanalytics-com"
+    },
+    {
+      "domain": "ledgerup.ai",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.ledgerup.ai"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.ledgerup.ai",
+      "page": "home",
+      "id": "ledgerup-ai"
+    },
+    {
+      "domain": "dimely.com",
+      "workflows": [
+        "05-p2p",
+        "06-o2c",
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://dimely.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://dimely.com",
+      "page": "home",
+      "id": "dimely-com"
+    },
+    {
+      "domain": "coupa.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://www.coupa.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.coupa.com",
+      "page": "home",
+      "id": "coupa-com"
+    },
+    {
+      "domain": "sap.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://www.sap.com/products/spend-management/ariba.html"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.sap.com/products/spend-management/ariba.html",
+      "page": "products-spend-management-ariba-html",
+      "id": "sap-com"
+    },
+    {
+      "domain": "ziphq.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://ziphq.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://ziphq.com",
+      "page": "home",
+      "id": "ziphq-com"
+    },
+    {
+      "domain": "tipalti.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://tipalti.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://tipalti.com",
+      "page": "home",
+      "id": "tipalti-com"
+    },
+    {
+      "domain": "vic.ai",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://www.vic.ai"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.vic.ai",
+      "page": "home",
+      "id": "vic-ai"
+    },
+    {
+      "domain": "stampli.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://www.stampli.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.stampli.com",
+      "page": "home",
+      "id": "stampli-com"
+    },
+    {
+      "domain": "ramp.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://ramp.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://ramp.com",
+      "page": "home",
+      "id": "ramp-com"
+    },
+    {
+      "domain": "ivalua.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://www.ivalua.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.ivalua.com",
+      "page": "home",
+      "id": "ivalua-com"
+    },
+    {
+      "domain": "jaggaer.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://www.jaggaer.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.jaggaer.com",
+      "page": "home",
+      "id": "jaggaer-com"
+    },
+    {
+      "domain": "bill.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://www.bill.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.bill.com",
+      "page": "home",
+      "id": "bill-com"
+    },
+    {
+      "domain": "airbase.com",
+      "workflows": [
+        "05-p2p"
+      ],
+      "urls": [
+        "https://www.airbase.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.airbase.com",
+      "page": "home",
+      "id": "airbase-com"
+    },
+    {
+      "domain": "highradius.com",
+      "workflows": [
+        "06-o2c"
+      ],
+      "urls": [
+        "https://www.highradius.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.highradius.com",
+      "page": "home",
+      "id": "highradius-com"
+    },
+    {
+      "domain": "sidetrade.com",
+      "workflows": [
+        "06-o2c"
+      ],
+      "urls": [
+        "https://www.sidetrade.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.sidetrade.com",
+      "page": "home",
+      "id": "sidetrade-com"
+    },
+    {
+      "domain": "billtrust.com",
+      "workflows": [
+        "06-o2c"
+      ],
+      "urls": [
+        "https://www.billtrust.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.billtrust.com",
+      "page": "home",
+      "id": "billtrust-com"
+    },
+    {
+      "domain": "tesorio.com",
+      "workflows": [
+        "06-o2c"
+      ],
+      "urls": [
+        "https://www.tesorio.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.tesorio.com",
+      "page": "home",
+      "id": "tesorio-com"
+    },
+    {
+      "domain": "versapay.com",
+      "workflows": [
+        "06-o2c"
+      ],
+      "urls": [
+        "https://www.versapay.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.versapay.com",
+      "page": "home",
+      "id": "versapay-com"
+    },
+    {
+      "domain": "tabs.com",
+      "workflows": [
+        "06-o2c"
+      ],
+      "urls": [
+        "https://www.tabs.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.tabs.com",
+      "page": "home",
+      "id": "tabs-com"
+    },
+    {
+      "domain": "docs.usedefinite.com",
+      "workflows": [
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://docs.usedefinite.com",
+        "https://docs.usedefinite.com/getting-started"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://docs.usedefinite.com",
+      "page": "home",
+      "id": "docs-usedefinite-com"
+    },
+    {
+      "domain": "docs.usedefinite.com",
+      "workflows": [
+        "07-r2r",
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://docs.usedefinite.com",
+        "https://docs.usedefinite.com/getting-started"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://docs.usedefinite.com/getting-started",
+      "page": "getting-started",
+      "id": "docs-usedefinite-com"
+    },
+    {
+      "domain": "blackline.com",
+      "workflows": [
+        "07-r2r"
+      ],
+      "urls": [
+        "https://www.blackline.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.blackline.com",
+      "page": "home",
+      "id": "blackline-com"
+    },
+    {
+      "domain": "floqast.com",
+      "workflows": [
+        "07-r2r"
+      ],
+      "urls": [
+        "https://www.floqast.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.floqast.com",
+      "page": "home",
+      "id": "floqast-com"
+    },
+    {
+      "domain": "numeric.io",
+      "workflows": [
+        "07-r2r"
+      ],
+      "urls": [
+        "https://www.numeric.io"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.numeric.io",
+      "page": "home",
+      "id": "numeric-io"
+    },
+    {
+      "domain": "trintech.com",
+      "workflows": [
+        "07-r2r"
+      ],
+      "urls": [
+        "https://www.trintech.com/cadency"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.trintech.com/cadency",
+      "page": "cadency",
+      "id": "trintech-com"
+    },
+    {
+      "domain": "onestream.com",
+      "workflows": [
+        "07-r2r"
+      ],
+      "urls": [
+        "https://www.onestream.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.onestream.com",
+      "page": "home",
+      "id": "onestream-com"
+    },
+    {
+      "domain": "workiva.com",
+      "workflows": [
+        "07-r2r"
+      ],
+      "urls": [
+        "https://www.workiva.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.workiva.com",
+      "page": "home",
+      "id": "workiva-com"
+    },
+    {
+      "domain": "pigment.com",
+      "workflows": [
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.pigment.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.pigment.com",
+      "page": "home",
+      "id": "pigment-com"
+    },
+    {
+      "domain": "anaplan.com",
+      "workflows": [
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.anaplan.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.anaplan.com",
+      "page": "home",
+      "id": "anaplan-com"
+    },
+    {
+      "domain": "workday.com",
+      "workflows": [
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.workday.com/en-us/products/adaptive-planning/overview.html"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.workday.com/en-us/products/adaptive-planning/overview.html",
+      "page": "en-us-products-adaptive-planning-overview-html",
+      "id": "workday-com"
+    },
+    {
+      "domain": "planful.com",
+      "workflows": [
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://planful.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://planful.com",
+      "page": "home",
+      "id": "planful-com"
+    },
+    {
+      "domain": "venasolutions.com",
+      "workflows": [
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.venasolutions.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.venasolutions.com",
+      "page": "home",
+      "id": "venasolutions-com"
+    },
+    {
+      "domain": "datarails.com",
+      "workflows": [
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.datarails.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.datarails.com",
+      "page": "home",
+      "id": "datarails-com"
+    },
+    {
+      "domain": "cubesoftware.com",
+      "workflows": [
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.cubesoftware.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.cubesoftware.com",
+      "page": "home",
+      "id": "cubesoftware-com"
+    },
+    {
+      "domain": "getaleph.com",
+      "workflows": [
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.getaleph.com"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.getaleph.com",
+      "page": "home",
+      "id": "getaleph-com"
+    },
+    {
+      "domain": "abacum.ai",
+      "workflows": [
+        "08-fp-a"
+      ],
+      "urls": [
+        "https://www.abacum.ai"
+      ],
+      "products": [
+        "financer"
+      ],
+      "url": "https://www.abacum.ai",
+      "page": "home",
+      "id": "abacum-ai"
+    },
+    {
+      "domain": "basedash.com",
+      "workflows": [
+        "09-d2i",
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.basedash.com",
+        "https://www.basedash.com/features/insights"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.basedash.com",
+      "page": "home",
+      "id": "basedash-com"
+    },
+    {
+      "domain": "basedash.com",
+      "workflows": [
+        "09-d2i",
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.basedash.com",
+        "https://www.basedash.com/features/insights"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.basedash.com/features/insights",
+      "page": "features-insights",
+      "id": "basedash-com"
+    },
+    {
+      "domain": "lopus.ai",
+      "workflows": [
+        "09-d2i",
+        "10-a2e"
+      ],
+      "urls": [
+        "https://lopus.ai"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://lopus.ai",
+      "page": "home",
+      "id": "lopus-ai"
+    },
+    {
+      "domain": "getdot.ai",
+      "workflows": [
+        "09-d2i",
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.getdot.ai",
+        "https://www.getdot.ai/automated-reports"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.getdot.ai",
+      "page": "home",
+      "id": "getdot-ai"
+    },
+    {
+      "domain": "getdot.ai",
+      "workflows": [
+        "09-d2i",
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.getdot.ai",
+        "https://www.getdot.ai/automated-reports"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.getdot.ai/automated-reports",
+      "page": "automated-reports",
+      "id": "getdot-ai"
+    },
+    {
+      "domain": "minusx.ai",
+      "workflows": [
+        "09-d2i",
+        "10-a2e"
+      ],
+      "urls": [
+        "https://minusx.ai"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://minusx.ai",
+      "page": "home",
+      "id": "minusx-ai"
+    },
+    {
+      "domain": "mora.com",
+      "workflows": [
+        "09-d2i",
+        "10-a2e"
+      ],
+      "urls": [
+        "https://mora.com"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://mora.com",
+      "page": "home",
+      "id": "mora-com"
+    },
+    {
+      "domain": "kater.ai",
+      "workflows": [
+        "09-d2i",
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.kater.ai"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.kater.ai",
+      "page": "home",
+      "id": "kater-ai"
+    },
+    {
+      "domain": "upsolve.ai",
+      "workflows": [
+        "09-d2i",
+        "10-a2e"
+      ],
+      "urls": [
+        "https://upsolve.ai"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://upsolve.ai",
+      "page": "home",
+      "id": "upsolve-ai"
+    },
+    {
+      "domain": "landing.kater.ai",
+      "workflows": [
+        "10-a2e"
+      ],
+      "urls": [
+        "https://landing.kater.ai/docs/ai/workflows"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://landing.kater.ai/docs/ai/workflows",
+      "page": "docs-ai-workflows",
+      "id": "landing-kater-ai"
+    },
+    {
+      "domain": "aws.amazon.com",
+      "workflows": [
+        "10-a2e"
+      ],
+      "urls": [
+        "https://aws.amazon.com/quicksight"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://aws.amazon.com/quicksight",
+      "page": "quicksight",
+      "id": "aws-amazon-com"
+    },
+    {
+      "domain": "learn.microsoft.com",
+      "workflows": [
+        "10-a2e"
+      ],
+      "urls": [
+        "https://learn.microsoft.com/fabric/data-activator/data-activator-introduction"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://learn.microsoft.com/fabric/data-activator/data-activator-introduction",
+      "page": "fabric-data-activator-data-activator-introduction",
+      "id": "learn-microsoft-com"
+    },
+    {
+      "domain": "datadoghq.com",
+      "workflows": [
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.datadoghq.com"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.datadoghq.com",
+      "page": "home",
+      "id": "datadoghq-com"
+    },
+    {
+      "domain": "montecarlodata.com",
+      "workflows": [
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.montecarlodata.com"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.montecarlodata.com",
+      "page": "home",
+      "id": "montecarlodata-com"
+    },
+    {
+      "domain": "anomalo.com",
+      "workflows": [
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.anomalo.com"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.anomalo.com",
+      "page": "home",
+      "id": "anomalo-com"
+    },
+    {
+      "domain": "metaplane.dev",
+      "workflows": [
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.metaplane.dev"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.metaplane.dev",
+      "page": "home",
+      "id": "metaplane-dev"
+    },
+    {
+      "domain": "soda.io",
+      "workflows": [
+        "10-a2e"
+      ],
+      "urls": [
+        "https://www.soda.io"
+      ],
+      "products": [
+        "seeker"
+      ],
+      "url": "https://www.soda.io",
+      "page": "home",
+      "id": "soda-io"
+    },
+    {
+      "domain": "promptloop.com",
+      "urls": [
+        "https://www.promptloop.com"
+      ],
+      "workflows": [
+        "01-l2o"
+      ],
+      "products": [
+        "closer"
+      ],
+      "url": "https://www.promptloop.com",
+      "page": "home",
+      "id": "promptloop-com"
+    },
+    {
+      "domain": "alpha-sense.com",
+      "urls": [
+        "https://www.alpha-sense.com",
+        "https://www.alpha-sense.com/platform/",
+        "https://www.alpha-sense.com/solutions/financial-research-platform/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.alpha-sense.com",
+      "page": "home",
+      "id": "alpha-sense-com"
+    },
+    {
+      "domain": "alpha-sense.com",
+      "urls": [
+        "https://www.alpha-sense.com",
+        "https://www.alpha-sense.com/platform/",
+        "https://www.alpha-sense.com/solutions/financial-research-platform/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.alpha-sense.com/platform/",
+      "page": "platform",
+      "id": "alpha-sense-com"
+    },
+    {
+      "domain": "alpha-sense.com",
+      "urls": [
+        "https://www.alpha-sense.com",
+        "https://www.alpha-sense.com/platform/",
+        "https://www.alpha-sense.com/solutions/financial-research-platform/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.alpha-sense.com/solutions/financial-research-platform/",
+      "page": "solutions-financial-research-platform",
+      "id": "alpha-sense-com"
+    },
+    {
+      "domain": "finance.yahoo.com",
+      "urls": [
+        "https://finance.yahoo.com/",
+        "https://finance.yahoo.com/research/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://finance.yahoo.com/",
+      "page": "home",
+      "id": "finance-yahoo-com"
+    },
+    {
+      "domain": "finance.yahoo.com",
+      "urls": [
+        "https://finance.yahoo.com/",
+        "https://finance.yahoo.com/research/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://finance.yahoo.com/research/",
+      "page": "research",
+      "id": "finance-yahoo-com"
+    },
+    {
+      "domain": "quartr.com",
+      "urls": [
+        "https://quartr.com/products/quartr-pro",
+        "https://quartr.com/features"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://quartr.com/products/quartr-pro",
+      "page": "products-quartr-pro",
+      "id": "quartr-com"
+    },
+    {
+      "domain": "quartr.com",
+      "urls": [
+        "https://quartr.com/products/quartr-pro",
+        "https://quartr.com/features"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://quartr.com/features",
+      "page": "features",
+      "id": "quartr-com"
+    },
+    {
+      "domain": "koyfin.com",
+      "urls": [
+        "https://www.koyfin.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.koyfin.com/",
+      "page": "home",
+      "id": "koyfin-com"
+    },
+    {
+      "domain": "fiscal.ai",
+      "urls": [
+        "https://fiscal.ai/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://fiscal.ai/",
+      "page": "home",
+      "id": "fiscal-ai"
+    },
+    {
+      "domain": "alphaspread.com",
+      "urls": [
+        "https://www.alphaspread.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.alphaspread.com/",
+      "page": "home",
+      "id": "alphaspread-com"
+    },
+    {
+      "domain": "finbar.com",
+      "urls": [
+        "https://finbar.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://finbar.com/",
+      "page": "home",
+      "id": "finbar-com",
+      "discovery": "yc-directory"
+    },
+    {
+      "domain": "keye.co",
+      "urls": [
+        "https://www.keye.co/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.keye.co/",
+      "page": "home",
+      "id": "keye-co",
+      "discovery": "yc-directory"
+    },
+    {
+      "domain": "trytrata.com",
+      "urls": [
+        "https://www.trytrata.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.trytrata.com/",
+      "page": "home",
+      "id": "trytrata-com",
+      "discovery": "yc-directory"
+    },
+    {
+      "domain": "fintool.com",
+      "urls": [
+        "https://www.fintool.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.fintool.com/",
+      "page": "home",
+      "id": "fintool-com",
+      "discovery": "yc-directory-acquired"
+    },
+    {
+      "domain": "yahooinc.com",
+      "urls": [
+        "https://www.yahooinc.com/press/introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.yahooinc.com/press/introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors",
+      "page": "press-introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors",
+      "id": "yahooinc-com",
+      "discovery": "user-reference"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/finbar"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/finbar",
+      "page": "companies-finbar",
+      "id": "ycombinator-com",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/keye"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/keye",
+      "page": "companies-keye",
+      "id": "ycombinator-com",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/trata"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/trata",
+      "page": "companies-trata",
+      "id": "ycombinator-com",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/fintool"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/fintool",
+      "page": "companies-fintool",
+      "id": "ycombinator-com",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "koyfin.com",
+      "urls": [
+        "https://www.koyfin.com/for-investors/equity-research/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.koyfin.com/for-investors/equity-research/",
+      "page": "for-investors-equity-research",
+      "id": "koyfin-com",
+      "discovery": "supplementary-investor"
+    },
+    {
+      "domain": "koyfin.com",
+      "urls": [
+        "https://www.koyfin.com/kai/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.koyfin.com/kai/",
+      "page": "kai",
+      "id": "koyfin-com",
+      "discovery": "supplementary-investor"
+    },
+    {
+      "domain": "dataglade.com",
+      "urls": [
+        "https://dataglade.com"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://dataglade.com",
+      "page": "home",
+      "id": "dataglade-com",
+      "name": "Dataglade",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/dataglade"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/dataglade",
+      "page": "companies-dataglade",
+      "id": "ycombinator-com",
+      "name": "Dataglade (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "withai.co",
+      "urls": [
+        "https://withai.co"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://withai.co",
+      "page": "home",
+      "id": "withai-co",
+      "name": "WithAI",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/withai"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/withai",
+      "page": "companies-withai",
+      "id": "ycombinator-com",
+      "name": "WithAI (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "cohesionplatform.com",
+      "urls": [
+        "https://cohesionplatform.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://cohesionplatform.com/",
+      "page": "home",
+      "id": "cohesionplatform-com",
+      "name": "Cohesion",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/cohesion"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/cohesion",
+      "page": "companies-cohesion",
+      "id": "ycombinator-com",
+      "name": "Cohesion (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "vantedgeai.com",
+      "urls": [
+        "https://www.vantedgeai.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.vantedgeai.com/",
+      "page": "home",
+      "id": "vantedgeai-com",
+      "name": "VantedgeAI",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/vantedgeai"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/vantedgeai",
+      "page": "companies-vantedgeai",
+      "id": "ycombinator-com",
+      "name": "VantedgeAI (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "latolabs.io",
+      "urls": [
+        "https://www.latolabs.io/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.latolabs.io/",
+      "page": "home",
+      "id": "latolabs-io",
+      "name": "LATO",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/lato"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/lato",
+      "page": "companies-lato",
+      "id": "ycombinator-com",
+      "name": "LATO (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "firaresearch.com",
+      "urls": [
+        "https://firaresearch.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://firaresearch.com/",
+      "page": "home",
+      "id": "firaresearch-com",
+      "name": "Fira",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/fira"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/fira",
+      "page": "companies-fira",
+      "id": "ycombinator-com",
+      "name": "Fira (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "kimpton.ai",
+      "urls": [
+        "https://kimpton.ai"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://kimpton.ai",
+      "page": "home",
+      "id": "kimpton-ai",
+      "name": "Kimpton AI",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/kimpton-ai"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/kimpton-ai",
+      "page": "companies-kimpton-ai",
+      "id": "ycombinator-com",
+      "name": "Kimpton AI (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "soriaanalytics.com",
+      "urls": [
+        "https://www.soriaanalytics.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.soriaanalytics.com/",
+      "page": "home",
+      "id": "soriaanalytics-com",
+      "name": "Soria",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/soria"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/soria",
+      "page": "companies-soria",
+      "id": "ycombinator-com",
+      "name": "Soria (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "hudson-labs.com",
+      "urls": [
+        "https://www.hudson-labs.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.hudson-labs.com/",
+      "page": "home",
+      "id": "hudson-labs-com",
+      "name": "Hudson Labs (formerly Bedrock AI)",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/hudson-labs"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/hudson-labs",
+      "page": "companies-hudson-labs",
+      "id": "ycombinator-com",
+      "name": "Hudson Labs (formerly Bedrock AI) (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "factiq.com",
+      "urls": [
+        "https://factiq.com/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://factiq.com/",
+      "page": "home",
+      "id": "factiq-com",
+      "name": "FactIQ",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/factiq"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/factiq",
+      "page": "companies-factiq",
+      "id": "ycombinator-com",
+      "name": "FactIQ (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "formulainsight.io",
+      "urls": [
+        "https://www.formulainsight.io/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.formulainsight.io/",
+      "page": "home",
+      "id": "formulainsight-io",
+      "name": "Formula Insight",
+      "discovery": "yc-local-index"
+    },
+    {
+      "domain": "ycombinator.com",
+      "urls": [
+        "https://www.ycombinator.com/companies/formula-insight"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://www.ycombinator.com/companies/formula-insight",
+      "page": "companies-formula-insight",
+      "id": "ycombinator-com",
+      "name": "Formula Insight (YC profile)",
+      "discovery": "yc-directory-source"
+    },
+    {
+      "domain": "finance.yahoo.com",
+      "urls": [
+        "https://finance.yahoo.com/plus/alphaspace/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://finance.yahoo.com/plus/alphaspace/",
+      "page": "plus-alphaspace",
+      "id": "finance-yahoo-com",
+      "name": "Yahoo Finance AlphaSpace",
+      "discovery": "user-reference"
+    },
+    {
+      "domain": "finance.yahoo.com",
+      "urls": [
+        "https://finance.yahoo.com/about/promos/gold/alphaspace/"
+      ],
+      "workflows": [
+        "investor-research"
+      ],
+      "products": [
+        "investor"
+      ],
+      "url": "https://finance.yahoo.com/about/promos/gold/alphaspace/",
+      "page": "about-promos-gold-alphaspace",
+      "id": "finance-yahoo-com",
+      "name": "Yahoo Finance AlphaSpace",
+      "discovery": "current-public-marketing-url"
+    }
+  ],
+  "local_yc_index": "/home/sagar/Desktop/yc_startup_explorer/yc_companies",
+  "investor_reference_note": "User clarified AlphaSpace by Yahoo Finance; YC candidates screened from the local explorer and their current public sites."
+}

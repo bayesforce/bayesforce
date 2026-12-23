@@ -1,0 +1,55 @@
+{
+  "domain": "blackline.com",
+  "workflows": [
+    "07-r2r"
+  ],
+  "urls": [
+    "https://www.blackline.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.blackline.com",
+  "page": "home",
+  "id": "blackline-com",
+  "capturedAt": "2026-12-22T16:49:31.788Z",
+  "directory": "financer/blackline-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.blackline.com/",
+  "title": "BlackLine: The Agentic Financial Operations Platform™",
+  "heroHeading": "The Agentic Financial Operations Platform for the Office of the CFO",
+  "observations": {
+    "fontFamily": "Inter, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 147,
+      "14px": 34,
+      "80px": 1,
+      "18px": 9,
+      "40px": 1,
+      "20px": 1,
+      "10px": 4,
+      "11px": 4,
+      "8px": 9,
+      "24px": 5,
+      "60px": 6,
+      "64px": 4,
+      "36px": 4,
+      "12px": 5,
+      "13.008px": 1
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 8968,
+    "visibleImages": 33,
+    "videos": 5,
+    "tabControls": 0,
+    "headingCount": 11
+  },
+  "heroScreenshot": "financer/blackline-com/home/hero.jpg",
+  "fullScreenshot": "financer/blackline-com/home/full.jpg"
+}

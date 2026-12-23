@@ -1,0 +1,52 @@
+{
+  "domain": "alpha-sense.com",
+  "urls": [
+    "https://www.alpha-sense.com",
+    "https://www.alpha-sense.com/platform/",
+    "https://www.alpha-sense.com/solutions/financial-research-platform/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.alpha-sense.com",
+  "page": "home",
+  "id": "alpha-sense-com",
+  "capturedAt": "2026-12-22T16:53:21.496Z",
+  "directory": "investor/alpha-sense-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.alpha-sense.com/",
+  "title": "AlphaSense | Market Intelligence and Search Platform",
+  "heroHeading": "Accelerate your workflow with AI insights you can trust",
+  "observations": {
+    "fontFamily": "Inter, \"Inter Fallback\", Arial, sans-serif, Inter, arial, sans-serif",
+    "bodySize": "17px",
+    "typeSizes": {
+      "18px": 1,
+      "14px": 78,
+      "17px": 96,
+      "72px": 3,
+      "19px": 11,
+      "48px": 5,
+      "36px": 11,
+      "12px": 11,
+      "22px": 19,
+      "30px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 12021,
+    "visibleImages": 39,
+    "videos": 6,
+    "tabControls": 6,
+    "headingCount": 30
+  },
+  "heroScreenshot": "investor/alpha-sense-com/home/hero.jpg",
+  "fullScreenshot": "investor/alpha-sense-com/home/full.jpg"
+}

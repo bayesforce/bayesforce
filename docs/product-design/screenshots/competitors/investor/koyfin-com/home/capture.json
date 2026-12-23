@@ -1,0 +1,52 @@
+{
+  "domain": "koyfin.com",
+  "urls": [
+    "https://www.koyfin.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.koyfin.com/",
+  "page": "home",
+  "id": "koyfin-com",
+  "capturedAt": "2026-12-22T16:54:07.076Z",
+  "directory": "investor/koyfin-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.koyfin.com/",
+  "title": "Koyfin | AI Investment Research & Portfolio Analytics",
+  "heroHeading": "Professional-grade investment research.",
+  "observations": {
+    "fontFamily": "AktivGrotesk, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "18px": 47,
+      "14px": 1,
+      "16px": 27,
+      "88px": 1,
+      "24px": 3,
+      "60px": 3,
+      "32px": 3,
+      "48px": 2,
+      "72px": 4,
+      "20px": 5,
+      "34px": 6,
+      "12px": 7
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 19397,
+    "visibleImages": 33,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 11
+  },
+  "heroScreenshot": "investor/koyfin-com/home/hero.jpg",
+  "fullScreenshot": "investor/koyfin-com/home/full.jpg"
+}

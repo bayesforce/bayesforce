@@ -1,0 +1,49 @@
+{
+  "domain": "finance.yahoo.com",
+  "urls": [
+    "https://finance.yahoo.com/plus/alphaspace/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://finance.yahoo.com/plus/alphaspace/",
+  "page": "plus-alphaspace",
+  "id": "finance-yahoo-com",
+  "name": "Yahoo Finance AlphaSpace",
+  "discovery": "user-reference",
+  "capturedAt": "2026-12-22T16:56:05.571Z",
+  "directory": "investor/finance-yahoo-com/plus-alphaspace",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "unavailable",
+  "httpStatus": 404,
+  "finalUrl": "https://finance.yahoo.com/?err=404",
+  "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "\"GT America\", Arial, sans-serif",
+    "bodySize": "14px",
+    "typeSizes": {
+      "14px": 329,
+      "32px": 1,
+      "12px": 112,
+      "18px": 6,
+      "16px": 26,
+      "24px": 1,
+      "20px": 56
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 11499,
+    "visibleImages": 63,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 83
+  },
+  "heroScreenshot": "investor/finance-yahoo-com/plus-alphaspace/hero.jpg",
+  "fullScreenshot": "investor/finance-yahoo-com/plus-alphaspace/full.jpg"
+}

@@ -1,0 +1,55 @@
+{
+  "domain": "thebillow.ai",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.thebillow.ai",
+    "https://www.thebillow.ai/case-studies/bva"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.thebillow.ai/case-studies/bva",
+  "page": "case-studies-bva",
+  "id": "thebillow-ai",
+  "capturedAt": "2026-12-22T16:46:53.126Z",
+  "directory": "financer/thebillow-ai/case-studies-bva",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://thebillow.ai/use-cases/budget-vs-actuals",
+  "title": "Automate Budget vs. Actuals in NetSuite and Planful | Billow",
+  "heroHeading": "Explain budget vs. actuals with the transactions behind each variance",
+  "observations": {
+    "fontFamily": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 15,
+      "14px": 7,
+      "15px": 7,
+      "68px": 1,
+      "20px": 4,
+      "46px": 1,
+      "28px": 6,
+      "17px": 7,
+      "44px": 2,
+      "18px": 5,
+      "13px": 14
+    },
+    "background": "rgb(247, 247, 244)",
+    "height": 4592,
+    "visibleImages": 1,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 17
+  },
+  "heroScreenshot": "financer/thebillow-ai/case-studies-bva/hero.jpg",
+  "fullScreenshot": "financer/thebillow-ai/case-studies-bva/full.jpg"
+}

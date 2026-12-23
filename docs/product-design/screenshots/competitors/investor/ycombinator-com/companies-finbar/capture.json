@@ -1,0 +1,45 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/finbar"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/finbar",
+  "page": "companies-finbar",
+  "id": "ycombinator-com",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:54:30.035Z",
+  "directory": "investor/ycombinator-com/companies-finbar",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/finbar",
+  "title": "Finbar: Financial intelligence for every investor | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 33,
+      "16px": 78,
+      "13px": 2,
+      "20px": 3
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 2799,
+    "visibleImages": 6,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 6
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-finbar/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-finbar/full.jpg"
+}

@@ -1,0 +1,46 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/soria"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/soria",
+  "page": "companies-soria",
+  "id": "ycombinator-com",
+  "name": "Soria (YC profile)",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:55:48.598Z",
+  "directory": "investor/ycombinator-com/companies-soria",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/soria",
+  "title": "Soria: AI Financial Research Terminal built for Healthcare (and beyond) | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 34,
+      "16px": 58,
+      "13px": 2,
+      "20px": 2
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 1972,
+    "visibleImages": 5,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 5
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-soria/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-soria/full.jpg"
+}

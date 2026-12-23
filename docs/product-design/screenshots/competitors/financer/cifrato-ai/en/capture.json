@@ -1,0 +1,59 @@
+{
+  "domain": "cifrato.ai",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://cifrato.ai/en"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://cifrato.ai/en",
+  "page": "en",
+  "id": "cifrato-ai",
+  "capturedAt": "2026-12-22T16:47:18.800Z",
+  "directory": "financer/cifrato-ai/en",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://cifrato.ai/en",
+  "title": "Cifrato — The agentic engine for accounting",
+  "heroHeading": "An accounting expert for your industry",
+  "observations": {
+    "fontFamily": "Manrope, \"Manrope Fallback\", Manrope, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 10,
+      "14px": 63,
+      "67.968px": 1,
+      "20px": 21,
+      "13px": 8,
+      "22px": 48,
+      "40px": 1,
+      "32px": 4,
+      "48px": 4,
+      "12px": 4,
+      "18px": 1,
+      "15px": 4,
+      "28px": 3,
+      "36px": 2,
+      "44px": 1,
+      "24px": 1
+    },
+    "background": "rgb(17, 17, 17)",
+    "height": 10465,
+    "visibleImages": 63,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 25
+  },
+  "heroScreenshot": "financer/cifrato-ai/en/hero.jpg",
+  "fullScreenshot": "financer/cifrato-ai/en/full.jpg"
+}

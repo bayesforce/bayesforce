@@ -1,0 +1,61 @@
+{
+  "domain": "monterey.ai",
+  "workflows": [
+    "03-c2r"
+  ],
+  "urls": [
+    "https://www.monterey.ai"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://www.monterey.ai",
+  "page": "home",
+  "id": "monterey-ai",
+  "capturedAt": "2026-12-22T16:46:42.187Z",
+  "directory": "mender/monterey-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.monterey.ai/",
+  "title": "Monterey AI - Copilot for Product Insights",
+  "heroHeading": "Aggregate, Analyze, Act On Customer Feedback",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "15.25px": 4,
+      "12px": 83,
+      "15px": 12,
+      "16px": 88,
+      "72px": 1,
+      "24px": 50,
+      "20px": 15,
+      "64px": 4,
+      "14px": 24,
+      "13.78px": 2,
+      "13.23px": 5,
+      "13.56px": 5,
+      "32px": 4,
+      "18px": 9,
+      "6.26px": 2,
+      "6.74px": 2,
+      "5.3px": 2,
+      "11.36px": 6,
+      "13.26px": 1,
+      "22px": 2,
+      "50px": 1
+    },
+    "background": "rgb(0, 0, 0)",
+    "height": 7359,
+    "visibleImages": 203,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 9
+  },
+  "heroScreenshot": "mender/monterey-ai/home/hero.jpg",
+  "fullScreenshot": "mender/monterey-ai/home/full.jpg"
+}

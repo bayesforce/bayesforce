@@ -1,0 +1,42 @@
+{
+  "domain": "sap.com",
+  "workflows": [
+    "05-p2p"
+  ],
+  "urls": [
+    "https://www.sap.com/products/spend-management/ariba.html"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.sap.com/products/spend-management/ariba.html",
+  "page": "products-spend-management-ariba-html",
+  "id": "sap-com",
+  "capturedAt": "2026-12-22T16:48:02.540Z",
+  "directory": "financer/sap-com/products-spend-management-ariba-html",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "blocked",
+  "httpStatus": 403,
+  "finalUrl": "https://www.sap.com/products/spend-management/ariba.html",
+  "title": "Access Denied",
+  "heroHeading": "Access Denied",
+  "observations": {
+    "fontFamily": "\"Times New Roman\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "32px": 1,
+      "16px": 2
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 1000,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 1
+  },
+  "heroScreenshot": "financer/sap-com/products-spend-management-ariba-html/hero.jpg",
+  "fullScreenshot": "financer/sap-com/products-spend-management-ariba-html/full.jpg"
+}

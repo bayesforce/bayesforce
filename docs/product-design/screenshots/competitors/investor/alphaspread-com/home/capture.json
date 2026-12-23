@@ -1,0 +1,44 @@
+{
+  "domain": "alphaspread.com",
+  "urls": [
+    "https://www.alphaspread.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.alphaspread.com/",
+  "page": "home",
+  "id": "alphaspread-com",
+  "capturedAt": "2026-12-22T16:54:12.122Z",
+  "directory": "investor/alphaspread-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "blocked",
+  "httpStatus": 403,
+  "finalUrl": "https://www.alphaspread.com/",
+  "title": "Just a moment...",
+  "heroHeading": "www.alphaspread.com",
+  "observations": {
+    "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "40px": 1,
+      "24px": 1,
+      "16px": 1,
+      "12px": 2
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 1000,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 2
+  },
+  "heroScreenshot": "investor/alphaspread-com/home/hero.jpg",
+  "fullScreenshot": "investor/alphaspread-com/home/full.jpg"
+}

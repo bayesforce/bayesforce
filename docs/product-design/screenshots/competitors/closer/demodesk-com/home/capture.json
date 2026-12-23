@@ -1,0 +1,56 @@
+{
+  "domain": "demodesk.com",
+  "workflows": [
+    "01-l2o",
+    "02-e2c"
+  ],
+  "urls": [
+    "https://demodesk.com",
+    "https://demodesk.com/ai-crew"
+  ],
+  "products": [
+    "closer"
+  ],
+  "url": "https://demodesk.com",
+  "page": "home",
+  "id": "demodesk-com",
+  "capturedAt": "2026-12-22T16:45:09.791Z",
+  "directory": "closer/demodesk-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://demodesk.ai/",
+  "title": "Demodesk: AI Meeting Assistant for Sales Teams",
+  "heroHeading": "You Didn’t Get Into Sales to Do Admin",
+  "observations": {
+    "fontFamily": "Roboto, \"Roboto Fallback\", Roboto, system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 111,
+      "16px": 47,
+      "65px": 1,
+      "20px": 2,
+      "13px": 4,
+      "12.5px": 6,
+      "12px": 5,
+      "10px": 7,
+      "11px": 5,
+      "48px": 8,
+      "18px": 9,
+      "28px": 1,
+      "15px": 1,
+      "24px": 1
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 8501,
+    "visibleImages": 82,
+    "videos": 3,
+    "tabControls": 0,
+    "headingCount": 20
+  },
+  "heroScreenshot": "closer/demodesk-com/home/hero.jpg",
+  "fullScreenshot": "closer/demodesk-com/home/full.jpg"
+}

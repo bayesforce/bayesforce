@@ -1,0 +1,59 @@
+{
+  "domain": "lopus.ai",
+  "workflows": [
+    "09-d2i",
+    "10-a2e"
+  ],
+  "urls": [
+    "https://lopus.ai"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://lopus.ai",
+  "page": "home",
+  "id": "lopus-ai",
+  "capturedAt": "2026-12-22T16:52:04.422Z",
+  "directory": "seeker/lopus-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://lopus.ai/",
+  "title": "Lopus | Homepage | Business Analytics",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "14px": 17,
+      "12px": 44,
+      "16px": 40,
+      "20px": 5,
+      "15px": 7,
+      "46px": 1,
+      "47px": 2,
+      "36px": 2,
+      "32px": 1,
+      "17px": 1,
+      "52px": 1,
+      "67px": 1,
+      "31px": 4,
+      "13px": 10,
+      "28px": 32,
+      "48px": 2,
+      "18px": 3,
+      "34px": 1
+    },
+    "background": "rgb(13, 11, 10)",
+    "height": 7678,
+    "visibleImages": 48,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 3
+  },
+  "heroScreenshot": "seeker/lopus-ai/home/hero.jpg",
+  "fullScreenshot": "seeker/lopus-ai/home/full.jpg"
+}

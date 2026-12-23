@@ -1,0 +1,48 @@
+{
+  "domain": "landing.kater.ai",
+  "workflows": [
+    "10-a2e"
+  ],
+  "urls": [
+    "https://landing.kater.ai/docs/ai/workflows"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://landing.kater.ai/docs/ai/workflows",
+  "page": "docs-ai-workflows",
+  "id": "landing-kater-ai",
+  "capturedAt": "2026-12-22T16:52:36.382Z",
+  "directory": "seeker/landing-kater-ai/docs-ai-workflows",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://landing.kater.ai/docs/ai/workflows/",
+  "title": "Scheduled workflows",
+  "heroHeading": "Scheduled workflows",
+  "observations": {
+    "fontFamily": "\"DM Sans Variable\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, \"sans-serif\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 147,
+      "20px": 2,
+      "16px": 193,
+      "12px": 2,
+      "48px": 1,
+      "18px": 7,
+      "15px": 1,
+      "36px": 14
+    },
+    "background": "rgb(221, 231, 239)",
+    "height": 11842,
+    "visibleImages": 3,
+    "videos": 0,
+    "tabControls": 3,
+    "headingCount": 19
+  },
+  "heroScreenshot": "seeker/landing-kater-ai/docs-ai-workflows/hero.jpg",
+  "fullScreenshot": "seeker/landing-kater-ai/docs-ai-workflows/full.jpg"
+}

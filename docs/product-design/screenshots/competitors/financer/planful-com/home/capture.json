@@ -1,0 +1,46 @@
+{
+  "domain": "planful.com",
+  "workflows": [
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://planful.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://planful.com",
+  "page": "home",
+  "id": "planful-com",
+  "capturedAt": "2026-12-22T16:50:50.557Z",
+  "directory": "financer/planful-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://planful.com/",
+  "title": "Drive Financial Performance with Planful",
+  "heroHeading": "FINANCIAL PERFORMANCE MANAGEMENT",
+  "observations": {
+    "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 108,
+      "18px": 14,
+      "14px": 1,
+      "60px": 1,
+      "48px": 6,
+      "36px": 5
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 10099,
+    "visibleImages": 37,
+    "videos": 0,
+    "tabControls": 11,
+    "headingCount": 13
+  },
+  "heroScreenshot": "financer/planful-com/home/hero.jpg",
+  "fullScreenshot": "financer/planful-com/home/full.jpg"
+}

@@ -1,0 +1,46 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/factiq"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/factiq",
+  "page": "companies-factiq",
+  "id": "ycombinator-com",
+  "name": "FactIQ (YC profile)",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:55:57.656Z",
+  "directory": "investor/ycombinator-com/companies-factiq",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/factiq",
+  "title": "FactIQ: Economic and financial intel for AI agents | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 33,
+      "16px": 84,
+      "13px": 2,
+      "20px": 3
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 2141,
+    "visibleImages": 8,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 10
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-factiq/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-factiq/full.jpg"
+}

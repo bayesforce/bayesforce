@@ -1,0 +1,52 @@
+{
+  "domain": "bill.com",
+  "workflows": [
+    "05-p2p"
+  ],
+  "urls": [
+    "https://www.bill.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.bill.com",
+  "page": "home",
+  "id": "bill-com",
+  "capturedAt": "2026-12-22T16:48:33.497Z",
+  "directory": "financer/bill-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.bill.com/",
+  "title": "BILL | Financial Operations Platform for Businesses & Firms",
+  "heroHeading": "Meet BILL. Your financial operations platform.",
+  "observations": {
+    "fontFamily": "\"Sohne Font\", Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 123,
+      "14px": 1,
+      "14.08px": 82,
+      "56px": 1,
+      "12px": 2,
+      "44px": 6,
+      "24px": 35,
+      "10px": 5,
+      "12.96px": 15,
+      "32px": 2,
+      "28px": 6,
+      "13.12px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 7658,
+    "visibleImages": 73,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 45
+  },
+  "heroScreenshot": "financer/bill-com/home/hero.jpg",
+  "fullScreenshot": "financer/bill-com/home/full.jpg"
+}

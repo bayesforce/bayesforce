@@ -1,0 +1,48 @@
+{
+  "domain": "cohesionplatform.com",
+  "urls": [
+    "https://cohesionplatform.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://cohesionplatform.com/",
+  "page": "home",
+  "id": "cohesionplatform-com",
+  "name": "Cohesion",
+  "discovery": "yc-local-index",
+  "capturedAt": "2026-12-22T16:55:04.283Z",
+  "directory": "investor/cohesionplatform-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://cohesionplatform.com/",
+  "title": "Cohesion | Modern Intelligence for Finance",
+  "heroHeading": "MODERN INTELLIGENCE FOR FINANCE",
+  "observations": {
+    "fontFamily": "Manrope, \"Avenir Next\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "18.4px": 1,
+      "12.48px": 2,
+      "80.64px": 1,
+      "11.2px": 1,
+      "11px": 1,
+      "12px": 6
+    },
+    "background": "rgb(14, 32, 21)",
+    "height": 1000,
+    "visibleImages": 3,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 1
+  },
+  "heroScreenshot": "investor/cohesionplatform-com/home/hero.jpg",
+  "fullScreenshot": "investor/cohesionplatform-com/home/full.jpg"
+}

@@ -1,0 +1,41 @@
+{
+  "domain": "jaggaer.com",
+  "workflows": [
+    "05-p2p"
+  ],
+  "urls": [
+    "https://www.jaggaer.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.jaggaer.com",
+  "page": "home",
+  "id": "jaggaer-com",
+  "capturedAt": "2026-12-22T16:48:33.331Z",
+  "directory": "financer/jaggaer-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "unavailable",
+  "httpStatus": 403,
+  "finalUrl": "https://www.jaggaer.com/",
+  "title": "Error 403 Forbidden",
+  "heroHeading": "403 Forbidden",
+  "observations": {
+    "fontFamily": "\"Times New Roman\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "32px": 1
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 1000,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 1
+  },
+  "heroScreenshot": "financer/jaggaer-com/home/hero.jpg",
+  "fullScreenshot": "financer/jaggaer-com/home/full.jpg"
+}

@@ -1,0 +1,51 @@
+{
+  "domain": "pigment.com",
+  "workflows": [
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.pigment.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.pigment.com",
+  "page": "home",
+  "id": "pigment-com",
+  "capturedAt": "2026-12-22T16:50:31.870Z",
+  "directory": "financer/pigment-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.pigment.com/",
+  "title": "Agentic AI for enterprise business planning | Pigment",
+  "heroHeading": "Run your business at the speed of change",
+  "observations": {
+    "fontFamily": "\"DM Sans\", sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 82,
+      "14px": 84,
+      "12px": 35,
+      "64px": 1,
+      "48px": 16,
+      "20px": 3,
+      "28px": 4,
+      "18px": 13,
+      "32px": 3,
+      "24px": 1,
+      "22px": 3
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 10580,
+    "visibleImages": 120,
+    "videos": 8,
+    "tabControls": 19,
+    "headingCount": 19
+  },
+  "heroScreenshot": "financer/pigment-com/home/hero.jpg",
+  "fullScreenshot": "financer/pigment-com/home/full.jpg"
+}

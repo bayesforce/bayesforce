@@ -1,0 +1,48 @@
+{
+  "domain": "yahooinc.com",
+  "urls": [
+    "https://www.yahooinc.com/press/introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.yahooinc.com/press/introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors",
+  "page": "press-introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors",
+  "id": "yahooinc-com",
+  "discovery": "user-reference",
+  "capturedAt": "2026-12-22T16:54:28.398Z",
+  "directory": "investor/yahooinc-com/press-introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.yahooinc.com/press/introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors",
+  "title": "Introducing AlphaSpace by Yahoo Finance: A Professional-Grade Investment Platform Built for Everyday Investors | Yahoo Inc.",
+  "heroHeading": "Introducing AlphaSpace by Yahoo Finance: A Professional-Grade Investment Platform Built for Everyday",
+  "observations": {
+    "fontFamily": "CentraNo2, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 48,
+      "14px": 17,
+      "24px": 1,
+      "56px": 1,
+      "72px": 1,
+      "21.008px": 3,
+      "12.8px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 3992,
+    "visibleImages": 12,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 5
+  },
+  "heroScreenshot": "investor/yahooinc-com/press-introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors/hero.jpg",
+  "fullScreenshot": "investor/yahooinc-com/press-introducing-alphaspace-by-yahoo-finance-a-professional-grade-investment-platform-built-for-everyday-investors/full.jpg"
+}

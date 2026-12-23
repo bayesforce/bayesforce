@@ -1,0 +1,50 @@
+{
+  "domain": "anomalo.com",
+  "workflows": [
+    "10-a2e"
+  ],
+  "urls": [
+    "https://www.anomalo.com"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://www.anomalo.com",
+  "page": "home",
+  "id": "anomalo-com",
+  "capturedAt": "2026-12-22T16:53:04.227Z",
+  "directory": "seeker/anomalo-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "consent": "Rejected optional cookies",
+  "finalUrl": "https://www.anomalo.com/",
+  "title": "Anomalo | Autonomous data system for the agentic enterprise",
+  "heroHeading": "The autonomous data system for the agentic enterprise",
+  "observations": {
+    "fontFamily": "neue-haas-grotesk-text, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 82,
+      "18px": 18,
+      "72px": 1,
+      "24px": 13,
+      "64px": 8,
+      "32px": 15,
+      "15px": 7,
+      "48px": 1,
+      "14px": 1
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 10156,
+    "visibleImages": 140,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 24
+  },
+  "heroScreenshot": "seeker/anomalo-com/home/hero.jpg",
+  "fullScreenshot": "seeker/anomalo-com/home/full.jpg"
+}

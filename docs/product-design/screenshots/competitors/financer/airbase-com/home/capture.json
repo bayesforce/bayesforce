@@ -1,0 +1,47 @@
+{
+  "domain": "airbase.com",
+  "workflows": [
+    "05-p2p"
+  ],
+  "urls": [
+    "https://www.airbase.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.airbase.com",
+  "page": "home",
+  "id": "airbase-com",
+  "capturedAt": "2026-12-22T16:48:36.806Z",
+  "directory": "financer/airbase-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.airbase.com/",
+  "title": "Airbase, a Paylocity Company | Airbase by Paylocity",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Inter, Helvetica, Arial, Lucida, sans-serif",
+    "bodySize": "18px",
+    "typeSizes": {
+      "18px": 23,
+      "14px": 6,
+      "16px": 3,
+      "41px": 1,
+      "35px": 1,
+      "29px": 1,
+      "13.008px": 1
+    },
+    "background": "rgb(249, 249, 247)",
+    "height": 1907,
+    "visibleImages": 6,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 3
+  },
+  "heroScreenshot": "financer/airbase-com/home/hero.jpg",
+  "fullScreenshot": "financer/airbase-com/home/full.jpg"
+}

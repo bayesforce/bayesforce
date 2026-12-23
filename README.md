@@ -8,7 +8,9 @@ Bayesforce's website currently presents the company and its products ahead of la
 docker compose up --build
 ```
 
-Open the coming-soon page at `http://localhost:8080` and the welcome API at `http://localhost:8000/api`. Stop both services with `docker compose down`.
+Open the frontend at `http://localhost:8080` and the welcome API at `http://localhost:8000/api`. The frontend runs Vite with mounted source and static files, so edits appear automatically in an open browser. Changes to frontend dependencies or the Dockerfile require `docker compose up --build` again. Stop both services with `docker compose down`.
+
+The frontend Dockerfile also retains a `production` target that builds static files and serves them through Nginx on port 80.
 
 ## Local development
 
@@ -24,4 +26,4 @@ The frontend builds to `frontend/build/` and can also be hosted as static files.
 
 ## Design and structure
 
-Read [product design](docs/product-design/index.md) for the landing-page direction. [System design](docs/system-design/index.md) has an index for decisions as they are made. The approved wordmark, Manrope typography, Signal Red, Graphite, and Warm White are the visual foundation. The frontend keeps the page static until product previews and working destinations are available.
+Read [product design](docs/product-design/index.md) for the landing-page direction. [System design](docs/system-design/index.md) has an index for decisions as they are made. The approved wordmark, Instrument Sans typography, Signal Red, Graphite, and Warm White are the visual foundation. The frontend keeps the page static until product previews and working destinations are available.

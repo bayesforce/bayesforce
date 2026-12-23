@@ -1,0 +1,46 @@
+{
+  "domain": "numeric.io",
+  "workflows": [
+    "07-r2r"
+  ],
+  "urls": [
+    "https://www.numeric.io"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.numeric.io",
+  "page": "home",
+  "id": "numeric-io",
+  "capturedAt": "2026-12-22T16:57:28.175Z",
+  "directory": "financer/numeric-io/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.numeric.io/",
+  "title": "Numeric | The Data Platform for Finance",
+  "heroHeading": "THE DATA PLATFORM FOR FINANCE TEAMS.",
+  "observations": {
+    "fontFamily": "Booton, Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 342,
+      "14px": 20,
+      "84px": 3,
+      "18px": 19,
+      "44px": 3,
+      "64px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 10744,
+    "visibleImages": 54,
+    "videos": 4,
+    "tabControls": 0,
+    "headingCount": 38
+  },
+  "heroScreenshot": "financer/numeric-io/home/hero.jpg",
+  "fullScreenshot": "financer/numeric-io/home/full.jpg"
+}

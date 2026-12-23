@@ -1,0 +1,52 @@
+{
+  "domain": "soda.io",
+  "workflows": [
+    "10-a2e"
+  ],
+  "urls": [
+    "https://www.soda.io"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://www.soda.io",
+  "page": "home",
+  "id": "soda-io",
+  "capturedAt": "2026-12-22T16:53:10.998Z",
+  "directory": "seeker/soda-io/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://soda.io/",
+  "title": "Soda Data Quality",
+  "heroHeading": "Stop data incidents before they hit production",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 215,
+      "13px": 8,
+      "14px": 81,
+      "72px": 1,
+      "20px": 7,
+      "18px": 20,
+      "16px": 29,
+      "48px": 7,
+      "24px": 3,
+      "10px": 6,
+      "64px": 2,
+      "26px": 4
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 10641,
+    "visibleImages": 80,
+    "videos": 2,
+    "tabControls": 0,
+    "headingCount": 12
+  },
+  "heroScreenshot": "seeker/soda-io/home/hero.jpg",
+  "fullScreenshot": "seeker/soda-io/home/full.jpg"
+}

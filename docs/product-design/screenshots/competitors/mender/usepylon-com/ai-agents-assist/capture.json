@@ -1,0 +1,48 @@
+{
+  "domain": "usepylon.com",
+  "workflows": [
+    "03-c2r",
+    "04-r2f"
+  ],
+  "urls": [
+    "https://www.usepylon.com",
+    "https://www.usepylon.com/ai-agents/assist",
+    "https://www.usepylon.com/ebooks/how-pylon-adopted-agentic-support"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://www.usepylon.com/ai-agents/assist",
+  "page": "ai-agents-assist",
+  "id": "usepylon-com",
+  "capturedAt": "2026-12-22T16:46:13.345Z",
+  "directory": "mender/usepylon-com/ai-agents-assist",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.usepylon.com/ai-agents/assist",
+  "title": "AI Assist Agent for Support | Pylon",
+  "heroHeading": "Direct the work. Your agent handles the rest.",
+  "observations": {
+    "fontFamily": "\"Die Grotesk Vf Roman\", Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 8,
+      "14px": 50,
+      "56px": 2,
+      "13px": 3,
+      "12px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 5843,
+    "visibleImages": 94,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 2
+  },
+  "heroScreenshot": "mender/usepylon-com/ai-agents-assist/hero.jpg",
+  "fullScreenshot": "mender/usepylon-com/ai-agents-assist/full.jpg"
+}

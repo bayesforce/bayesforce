@@ -1,0 +1,51 @@
+{
+  "domain": "onestream.com",
+  "workflows": [
+    "07-r2r"
+  ],
+  "urls": [
+    "https://www.onestream.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.onestream.com",
+  "page": "home",
+  "id": "onestream-com",
+  "capturedAt": "2026-12-22T16:50:03.099Z",
+  "directory": "financer/onestream-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.onestream.com/",
+  "title": "OneStream | AI Operating System for Modern Finance | EPM Platform",
+  "heroHeading": "The AI operating system for modern Finance",
+  "observations": {
+    "fontFamily": "osSans, \"osSans Fallback\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "15px": 10,
+      "16px": 69,
+      "14px": 1,
+      "18px": 3,
+      "64.1194px": 1,
+      "21.12px": 30,
+      "36.7995px": 7,
+      "48.5753px": 6,
+      "27.8784px": 7,
+      "20px": 18,
+      "24px": 4
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 7409,
+    "visibleImages": 30,
+    "videos": 0,
+    "tabControls": 7,
+    "headingCount": 36
+  },
+  "heroScreenshot": "financer/onestream-com/home/hero.jpg",
+  "fullScreenshot": "financer/onestream-com/home/full.jpg"
+}

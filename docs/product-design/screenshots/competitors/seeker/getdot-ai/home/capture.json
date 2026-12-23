@@ -1,0 +1,56 @@
+{
+  "domain": "getdot.ai",
+  "workflows": [
+    "09-d2i",
+    "10-a2e"
+  ],
+  "urls": [
+    "https://www.getdot.ai",
+    "https://www.getdot.ai/automated-reports"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://www.getdot.ai",
+  "page": "home",
+  "id": "getdot-ai",
+  "capturedAt": "2026-12-22T16:52:04.883Z",
+  "directory": "seeker/getdot-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.getdot.ai/",
+  "title": "Dot · Your AI Data Analyst in Slack, Teams and Email",
+  "heroHeading": "Dot, your AI Data Analyst",
+  "observations": {
+    "fontFamily": "Inter, \"Inter Fallback\", \"Inter Fallback Linux\", \"Inter Fallback Roboto\"",
+    "bodySize": "15px",
+    "typeSizes": {
+      "15px": 86,
+      "16px": 5,
+      "75px": 1,
+      "22px": 1,
+      "20px": 2,
+      "14px": 38,
+      "30px": 5,
+      "12px": 7,
+      "13px": 10,
+      "11.5px": 6,
+      "11px": 9,
+      "24px": 1,
+      "18px": 1,
+      "44px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 5769,
+    "visibleImages": 72,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 17
+  },
+  "heroScreenshot": "seeker/getdot-ai/home/hero.jpg",
+  "fullScreenshot": "seeker/getdot-ai/home/full.jpg"
+}

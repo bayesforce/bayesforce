@@ -1,0 +1,50 @@
+{
+  "domain": "mora.com",
+  "workflows": [
+    "09-d2i",
+    "10-a2e"
+  ],
+  "urls": [
+    "https://mora.com"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://mora.com",
+  "page": "home",
+  "id": "mora-com",
+  "capturedAt": "2026-12-22T16:52:19.317Z",
+  "directory": "seeker/mora-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://mora.com/",
+  "title": "Mora – AI Powered Data Platform",
+  "heroHeading": "The Analytics Platform built for the AI era",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "14px": 206,
+      "12px": 44,
+      "48px": 1,
+      "16px": 9,
+      "40px": 7,
+      "36px": 2,
+      "32px": 4,
+      "13px": 5,
+      "11px": 3
+    },
+    "background": "rgb(250, 250, 250)",
+    "height": 10405,
+    "visibleImages": 27,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 10
+  },
+  "heroScreenshot": "seeker/mora-com/home/hero.jpg",
+  "fullScreenshot": "seeker/mora-com/home/full.jpg"
+}

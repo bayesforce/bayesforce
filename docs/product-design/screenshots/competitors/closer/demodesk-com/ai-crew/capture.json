@@ -1,0 +1,49 @@
+{
+  "domain": "demodesk.com",
+  "workflows": [
+    "01-l2o",
+    "02-e2c"
+  ],
+  "urls": [
+    "https://demodesk.com",
+    "https://demodesk.com/ai-crew"
+  ],
+  "products": [
+    "closer"
+  ],
+  "url": "https://demodesk.com/ai-crew",
+  "page": "ai-crew",
+  "id": "demodesk-com",
+  "capturedAt": "2026-12-22T16:45:10.188Z",
+  "directory": "closer/demodesk-com/ai-crew",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://demodesk.ai/ai-crew",
+  "title": "AI Crew: Your AI Sales Team | Demodesk",
+  "heroHeading": "Your AI sales team.",
+  "observations": {
+    "fontFamily": "Roboto, \"Roboto Fallback\", Roboto, system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 131,
+      "16px": 24,
+      "80px": 1,
+      "18px": 10,
+      "48px": 4,
+      "12px": 7,
+      "30px": 2
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 5621,
+    "visibleImages": 12,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 30
+  },
+  "heroScreenshot": "closer/demodesk-com/ai-crew/hero.jpg",
+  "fullScreenshot": "closer/demodesk-com/ai-crew/full.jpg"
+}

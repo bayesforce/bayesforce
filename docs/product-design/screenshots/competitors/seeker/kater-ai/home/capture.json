@@ -1,0 +1,45 @@
+{
+  "domain": "kater.ai",
+  "workflows": [
+    "09-d2i",
+    "10-a2e"
+  ],
+  "urls": [
+    "https://www.kater.ai"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://www.kater.ai",
+  "page": "home",
+  "id": "kater-ai",
+  "capturedAt": "2026-12-22T16:52:22.283Z",
+  "directory": "seeker/kater-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.kater.ai/",
+  "title": "Kater.ai | Turn Data Into Decisions",
+  "heroHeading": "Your company's data blueprint",
+  "observations": {
+    "fontFamily": "Inter, sans-serif",
+    "bodySize": "14px",
+    "typeSizes": {
+      "14px": 16,
+      "78px": 1,
+      "23px": 2,
+      "17px": 9
+    },
+    "background": "rgb(0, 17, 25)",
+    "height": 24003,
+    "visibleImages": 81,
+    "videos": 2,
+    "tabControls": 0,
+    "headingCount": 1
+  },
+  "heroScreenshot": "seeker/kater-ai/home/hero.jpg",
+  "fullScreenshot": "seeker/kater-ai/home/full.jpg"
+}

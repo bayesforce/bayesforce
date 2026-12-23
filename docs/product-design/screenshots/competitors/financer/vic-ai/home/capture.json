@@ -1,0 +1,52 @@
+{
+  "domain": "vic.ai",
+  "workflows": [
+    "05-p2p"
+  ],
+  "urls": [
+    "https://www.vic.ai"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.vic.ai",
+  "page": "home",
+  "id": "vic-ai",
+  "capturedAt": "2026-12-22T16:48:11.523Z",
+  "directory": "financer/vic-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.vic.ai/",
+  "title": "AP Automation Software | AI-First Invoice Processing | Vic.ai",
+  "heroHeading": "Accounts payable that runs itself. On your terms.",
+  "observations": {
+    "fontFamily": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+    "bodySize": "14px",
+    "typeSizes": {
+      "14px": 52,
+      "12px": 62,
+      "53.28px": 1,
+      "17px": 14,
+      "24px": 1,
+      "60px": 1,
+      "15px": 4,
+      "12.5px": 1,
+      "51.84px": 1,
+      "18px": 1,
+      "63.36px": 1,
+      "19px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 8928,
+    "visibleImages": 89,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 3
+  },
+  "heroScreenshot": "financer/vic-ai/home/hero.jpg",
+  "fullScreenshot": "financer/vic-ai/home/full.jpg"
+}

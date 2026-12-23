@@ -1,0 +1,56 @@
+{
+  "domain": "thebillow.ai",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.thebillow.ai",
+    "https://www.thebillow.ai/case-studies/bva"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.thebillow.ai",
+  "page": "home",
+  "id": "thebillow-ai",
+  "capturedAt": "2026-12-22T16:46:45.118Z",
+  "directory": "financer/thebillow-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://thebillow.ai/",
+  "title": "AI Accounting Firm for Bookkeeping & Monthly Close | Billow",
+  "heroHeading": "Faster accounting. Lower fees.",
+  "observations": {
+    "fontFamily": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 51,
+      "14px": 31,
+      "76px": 1,
+      "21px": 1,
+      "13px": 17,
+      "48px": 4,
+      "44px": 7,
+      "19px": 15,
+      "17px": 6,
+      "12px": 6,
+      "15px": 22,
+      "9.5px": 10
+    },
+    "background": "rgb(247, 247, 244)",
+    "height": 8118,
+    "visibleImages": 58,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 40
+  },
+  "heroScreenshot": "financer/thebillow-ai/home/hero.jpg",
+  "fullScreenshot": "financer/thebillow-ai/home/full.jpg"
+}

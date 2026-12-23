@@ -1,0 +1,56 @@
+{
+  "domain": "docs.usedefinite.com",
+  "workflows": [
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://docs.usedefinite.com",
+    "https://docs.usedefinite.com/getting-started"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://docs.usedefinite.com",
+  "page": "home",
+  "id": "docs-usedefinite-com",
+  "capturedAt": "2026-12-22T16:49:24.383Z",
+  "directory": "financer/docs-usedefinite-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://docs.usedefinite.com/",
+  "title": "Definite Documentation",
+  "heroHeading": "Know what is ready. Prove every check.",
+  "observations": {
+    "fontFamily": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "12px": 9,
+      "28px": 2,
+      "13px": 5,
+      "96px": 1,
+      "22px": 10,
+      "15.5px": 1,
+      "10px": 1,
+      "34px": 4,
+      "10.5px": 4,
+      "64px": 2,
+      "13.5px": 6,
+      "16px": 14,
+      "14.5px": 9,
+      "14px": 1
+    },
+    "background": "rgb(240, 235, 227)",
+    "height": 2996,
+    "visibleImages": 2,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 12
+  },
+  "heroScreenshot": "financer/docs-usedefinite-com/home/hero.jpg",
+  "fullScreenshot": "financer/docs-usedefinite-com/home/full.jpg"
+}

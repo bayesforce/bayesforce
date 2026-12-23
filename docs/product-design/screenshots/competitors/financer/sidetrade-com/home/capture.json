@@ -1,0 +1,41 @@
+{
+  "domain": "sidetrade.com",
+  "workflows": [
+    "06-o2c"
+  ],
+  "urls": [
+    "https://www.sidetrade.com"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.sidetrade.com",
+  "page": "home",
+  "id": "sidetrade-com",
+  "capturedAt": "2026-12-22T16:48:47.961Z",
+  "directory": "financer/sidetrade-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "unavailable",
+  "httpStatus": 403,
+  "finalUrl": "https://www.sidetrade.com/",
+  "title": "Error 403 Forbidden",
+  "heroHeading": "403 Forbidden",
+  "observations": {
+    "fontFamily": "\"Times New Roman\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "32px": 1
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 1000,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 1
+  },
+  "heroScreenshot": "financer/sidetrade-com/home/hero.jpg",
+  "fullScreenshot": "financer/sidetrade-com/home/full.jpg"
+}

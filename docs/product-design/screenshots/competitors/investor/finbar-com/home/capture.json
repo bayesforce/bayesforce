@@ -1,0 +1,58 @@
+{
+  "domain": "finbar.com",
+  "urls": [
+    "https://finbar.com/"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://finbar.com/",
+  "page": "home",
+  "id": "finbar-com",
+  "discovery": "yc-directory",
+  "capturedAt": "2026-12-22T16:54:13.247Z",
+  "directory": "investor/finbar-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://finbar.com/",
+  "title": "Finbar — The AI financial analyst for investment teams",
+  "heroHeading": "The AI financial analyst for investment teams.",
+  "observations": {
+    "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 8,
+      "30px": 2,
+      "12px": 45,
+      "52.56px": 1,
+      "15px": 1,
+      "11px": 12,
+      "9px": 3,
+      "10px": 12,
+      "40.32px": 4,
+      "13px": 6,
+      "21px": 3,
+      "43.2px": 1,
+      "18px": 1,
+      "20px": 1,
+      "16.8px": 1,
+      "14.4px": 1,
+      "12.8px": 2
+    },
+    "background": "rgba(0, 0, 0, 0)",
+    "height": 4768,
+    "visibleImages": 0,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 19
+  },
+  "heroScreenshot": "investor/finbar-com/home/hero.jpg",
+  "fullScreenshot": "investor/finbar-com/home/full.jpg"
+}

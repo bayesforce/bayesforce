@@ -15,7 +15,7 @@ The repository [AGENTS.md](../AGENTS.md) applies throughout this subtree. The ru
 ## Design quality
 
 - Never use tiny text or exaggerated headlines merely to manufacture whitespace.
-- Keep metadata at least 12px, use restrained letter spacing, and scale headings consistently across viewport sizes. Preserve the approved wordmark, Manrope typography, and Signal Red / Graphite / Warm White palette.
+- Keep metadata at least 12px, use restrained letter spacing, and scale headings consistently across viewport sizes. Preserve the approved wordmark, Instrument Sans typography, and Signal Red / Graphite / Warm White palette.
 - Avoid generic slogans, repetitive antithesis, ornamental numbering/dots/arrows, gratuitous animations, and meaningless charts.
 - Use meaningful domain-specific content and visuals.
 - Every visible control must have a real purpose, working action, and understandable affordance. Avoid dead links, fake interactions, and empty placeholder sections.

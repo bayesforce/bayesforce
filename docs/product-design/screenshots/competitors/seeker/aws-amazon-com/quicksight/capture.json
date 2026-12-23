@@ -1,0 +1,49 @@
+{
+  "domain": "aws.amazon.com",
+  "workflows": [
+    "10-a2e"
+  ],
+  "urls": [
+    "https://aws.amazon.com/quicksight"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://aws.amazon.com/quicksight",
+  "page": "quicksight",
+  "id": "aws-amazon-com",
+  "capturedAt": "2026-12-22T16:52:39.238Z",
+  "directory": "seeker/aws-amazon-com/quicksight",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://aws.amazon.com/quick/quicksight/",
+  "title": "AI-Powered Business Intelligence - AWS Quick Sight - AWS",
+  "heroHeading": "AWS Quick Sight",
+  "observations": {
+    "fontFamily": "Arial, sans-serif",
+    "bodySize": "14px",
+    "typeSizes": {
+      "14px": 100,
+      "16px": 41,
+      "40px": 1,
+      "20px": 2,
+      "32px": 6,
+      "16.38px": 3,
+      "28px": 5,
+      "18px": 5,
+      "24px": 3
+    },
+    "background": "rgb(249, 248, 246)",
+    "height": 7067,
+    "visibleImages": 11,
+    "videos": 0,
+    "tabControls": 28,
+    "headingCount": 23
+  },
+  "heroScreenshot": "seeker/aws-amazon-com/quicksight/hero.jpg",
+  "fullScreenshot": "seeker/aws-amazon-com/quicksight/full.jpg"
+}

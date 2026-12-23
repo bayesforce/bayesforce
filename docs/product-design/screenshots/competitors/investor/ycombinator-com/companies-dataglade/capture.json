@@ -1,0 +1,46 @@
+{
+  "domain": "ycombinator.com",
+  "urls": [
+    "https://www.ycombinator.com/companies/dataglade"
+  ],
+  "workflows": [
+    "investor-research"
+  ],
+  "products": [
+    "investor"
+  ],
+  "url": "https://www.ycombinator.com/companies/dataglade",
+  "page": "companies-dataglade",
+  "id": "ycombinator-com",
+  "name": "Dataglade (YC profile)",
+  "discovery": "yc-directory-source",
+  "capturedAt": "2026-12-22T16:54:59.410Z",
+  "directory": "investor/ycombinator-com/companies-dataglade",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.ycombinator.com/companies/dataglade",
+  "title": "Dataglade: The smart way to research stocks. | Y Combinator",
+  "heroHeading": "",
+  "observations": {
+    "fontFamily": "Avenir, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 33,
+      "16px": 47,
+      "13px": 2,
+      "20px": 3
+    },
+    "background": "rgb(245, 245, 238)",
+    "height": 1599,
+    "visibleImages": 7,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 5
+  },
+  "heroScreenshot": "investor/ycombinator-com/companies-dataglade/hero.jpg",
+  "fullScreenshot": "investor/ycombinator-com/companies-dataglade/full.jpg"
+}

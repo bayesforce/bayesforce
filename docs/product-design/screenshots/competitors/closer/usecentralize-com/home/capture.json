@@ -1,0 +1,51 @@
+{
+  "domain": "usecentralize.com",
+  "workflows": [
+    "02-e2c"
+  ],
+  "urls": [
+    "https://www.usecentralize.com"
+  ],
+  "products": [
+    "closer"
+  ],
+  "url": "https://www.usecentralize.com",
+  "page": "home",
+  "id": "usecentralize-com",
+  "capturedAt": "2026-12-22T16:45:15.401Z",
+  "directory": "closer/usecentralize-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.usecentralize.com/",
+  "title": "Centralize | Relationship Workspace for Enterprise Deal Teams",
+  "heroHeading": "Every deal needs a map",
+  "observations": {
+    "fontFamily": "\"Gt Standard\", Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 17,
+      "16px": 10,
+      "13px": 4,
+      "78px": 1,
+      "22px": 1,
+      "48px": 6,
+      "36px": 3,
+      "20px": 4,
+      "18px": 10,
+      "17px": 22,
+      "21px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 8042,
+    "visibleImages": 78,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 11
+  },
+  "heroScreenshot": "closer/usecentralize-com/home/hero.jpg",
+  "fullScreenshot": "closer/usecentralize-com/home/full.jpg"
+}

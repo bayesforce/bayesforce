@@ -1,0 +1,48 @@
+{
+  "domain": "usepylon.com",
+  "workflows": [
+    "03-c2r",
+    "04-r2f"
+  ],
+  "urls": [
+    "https://www.usepylon.com",
+    "https://www.usepylon.com/ai-agents/assist",
+    "https://www.usepylon.com/ebooks/how-pylon-adopted-agentic-support"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://www.usepylon.com",
+  "page": "home",
+  "id": "usepylon-com",
+  "capturedAt": "2026-12-22T16:45:59.165Z",
+  "directory": "mender/usepylon-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.usepylon.com/",
+  "title": "Pylon: Agentic B2B Support",
+  "heroHeading": "The new way to run customer support.",
+  "observations": {
+    "fontFamily": "\"Die Grotesk Vf Roman\", Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "14px": 51,
+      "16px": 58,
+      "72px": 1,
+      "42px": 3,
+      "12px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 5994,
+    "visibleImages": 105,
+    "videos": 2,
+    "tabControls": 4,
+    "headingCount": 4
+  },
+  "heroScreenshot": "mender/usepylon-com/home/hero.jpg",
+  "fullScreenshot": "mender/usepylon-com/home/full.jpg"
+}

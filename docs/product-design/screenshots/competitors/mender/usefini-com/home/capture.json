@@ -1,0 +1,55 @@
+{
+  "domain": "usefini.com",
+  "workflows": [
+    "03-c2r",
+    "04-r2f"
+  ],
+  "urls": [
+    "https://www.usefini.com",
+    "https://www.usefini.com/knowledge-atlas"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://www.usefini.com",
+  "page": "home",
+  "id": "usefini-com",
+  "capturedAt": "2026-12-22T16:45:55.129Z",
+  "directory": "mender/usefini-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.usefini.com/",
+  "title": "Fini: AI Customer Support Agent",
+  "heroHeading": "Fini is an AI customer support agent that resolves 90% of tickets",
+  "observations": {
+    "fontFamily": "sans-serif",
+    "bodySize": "12px",
+    "typeSizes": {
+      "12px": 143,
+      "56px": 1,
+      "18px": 14,
+      "14px": 115,
+      "24px": 4,
+      "13px": 7,
+      "15px": 5,
+      "42px": 7,
+      "20px": 4,
+      "16px": 27,
+      "36px": 1,
+      "10px": 5,
+      "46px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 10363,
+    "visibleImages": 90,
+    "videos": 1,
+    "tabControls": 0,
+    "headingCount": 19
+  },
+  "heroScreenshot": "mender/usefini-com/home/hero.jpg",
+  "fullScreenshot": "mender/usefini-com/home/full.jpg"
+}

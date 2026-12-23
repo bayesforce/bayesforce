@@ -1,0 +1,53 @@
+{
+  "domain": "montecarlodata.com",
+  "workflows": [
+    "10-a2e"
+  ],
+  "urls": [
+    "https://www.montecarlodata.com"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://www.montecarlodata.com",
+  "page": "home",
+  "id": "montecarlodata-com",
+  "capturedAt": "2026-12-22T16:52:56.925Z",
+  "directory": "seeker/montecarlodata-com/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://montecarlo.ai/",
+  "title": "Monte Carlo | Data + AI Agent Observability Platform",
+  "heroHeading": "Trust your agents in production",
+  "observations": {
+    "fontFamily": "Outfit, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 22,
+      "14px": 5,
+      "78px": 1,
+      "17.28px": 1,
+      "15px": 6,
+      "44px": 4,
+      "18px": 2,
+      "20px": 1,
+      "12px": 10,
+      "11px": 1,
+      "48px": 3,
+      "13px": 3,
+      "17px": 64
+    },
+    "background": "rgb(0, 17, 29)",
+    "height": 6524,
+    "visibleImages": 40,
+    "videos": 0,
+    "tabControls": 3,
+    "headingCount": 11
+  },
+  "heroScreenshot": "seeker/montecarlodata-com/home/hero.jpg",
+  "fullScreenshot": "seeker/montecarlodata-com/home/full.jpg"
+}

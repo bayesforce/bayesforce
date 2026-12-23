@@ -1,0 +1,62 @@
+{
+  "domain": "getdot.ai",
+  "workflows": [
+    "09-d2i",
+    "10-a2e"
+  ],
+  "urls": [
+    "https://www.getdot.ai",
+    "https://www.getdot.ai/automated-reports"
+  ],
+  "products": [
+    "seeker"
+  ],
+  "url": "https://www.getdot.ai/automated-reports",
+  "page": "automated-reports",
+  "id": "getdot-ai",
+  "capturedAt": "2026-12-22T16:52:13.803Z",
+  "directory": "seeker/getdot-ai/automated-reports",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.getdot.ai/automated-reports",
+  "title": "Automated KPI Reporting: Decks, PDFs and Alerts on Schedule · Dot",
+  "heroHeading": "Reports that arrive finished.",
+  "observations": {
+    "fontFamily": "Inter, \"Inter Fallback\", \"Inter Fallback Linux\", \"Inter Fallback Roboto\"",
+    "bodySize": "15px",
+    "typeSizes": {
+      "15px": 44,
+      "16px": 7,
+      "12px": 11,
+      "56px": 1,
+      "19px": 1,
+      "18px": 4,
+      "19.815px": 1,
+      "13px": 15,
+      "14px": 46,
+      "13.5px": 1,
+      "11.5px": 5,
+      "30px": 5,
+      "14.52px": 1,
+      "24px": 2,
+      "11.7975px": 1,
+      "12.5px": 6,
+      "11px": 14,
+      "40px": 1,
+      "17px": 2,
+      "44px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 8719,
+    "visibleImages": 25,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 26
+  },
+  "heroScreenshot": "seeker/getdot-ai/automated-reports/hero.jpg",
+  "fullScreenshot": "seeker/getdot-ai/automated-reports/full.jpg"
+}

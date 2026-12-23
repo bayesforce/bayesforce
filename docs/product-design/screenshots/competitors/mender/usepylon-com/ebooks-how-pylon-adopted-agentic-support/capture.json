@@ -1,0 +1,50 @@
+{
+  "domain": "usepylon.com",
+  "workflows": [
+    "03-c2r",
+    "04-r2f"
+  ],
+  "urls": [
+    "https://www.usepylon.com",
+    "https://www.usepylon.com/ai-agents/assist",
+    "https://www.usepylon.com/ebooks/how-pylon-adopted-agentic-support"
+  ],
+  "products": [
+    "mender"
+  ],
+  "url": "https://www.usepylon.com/ebooks/how-pylon-adopted-agentic-support",
+  "page": "ebooks-how-pylon-adopted-agentic-support",
+  "id": "usepylon-com",
+  "capturedAt": "2026-12-22T16:46:17.446Z",
+  "directory": "mender/usepylon-com/ebooks-how-pylon-adopted-agentic-support",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.usepylon.com/ebooks/how-pylon-adopted-agentic-support",
+  "title": "How Pylon adopted Agentic Support | Pylon",
+  "heroHeading": "How Pylon adopted Agentic Support",
+  "observations": {
+    "fontFamily": "\"Die Grotesk Vf Roman\", Arial, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 75,
+      "14px": 62,
+      "72px": 1,
+      "42px": 11,
+      "22px": 11,
+      "20px": 1,
+      "12px": 2
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 16242,
+    "visibleImages": 17,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 23
+  },
+  "heroScreenshot": "mender/usepylon-com/ebooks-how-pylon-adopted-agentic-support/hero.jpg",
+  "fullScreenshot": "mender/usepylon-com/ebooks-how-pylon-adopted-agentic-support/full.jpg"
+}

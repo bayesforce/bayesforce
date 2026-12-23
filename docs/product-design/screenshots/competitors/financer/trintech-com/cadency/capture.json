@@ -1,0 +1,52 @@
+{
+  "domain": "trintech.com",
+  "workflows": [
+    "07-r2r"
+  ],
+  "urls": [
+    "https://www.trintech.com/cadency"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.trintech.com/cadency",
+  "page": "cadency",
+  "id": "trintech-com",
+  "capturedAt": "2026-12-22T16:50:02.166Z",
+  "directory": "financer/trintech-com/cadency",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.trintech.com/cadency/",
+  "title": "Cadency: Transformative Financial Close Software",
+  "heroHeading": "Financial Close Platform for Large Enterprises",
+  "observations": {
+    "fontFamily": "Aptos, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 77,
+      "18px": 7,
+      "15px": 33,
+      "56px": 1,
+      "20px": 14,
+      "24px": 2,
+      "14px": 9,
+      "36px": 1,
+      "13px": 1,
+      "32px": 2,
+      "28px": 2,
+      "40px": 1
+    },
+    "background": "rgb(255, 255, 255)",
+    "height": 6501,
+    "visibleImages": 46,
+    "videos": 0,
+    "tabControls": 17,
+    "headingCount": 12
+  },
+  "heroScreenshot": "financer/trintech-com/cadency/hero.jpg",
+  "fullScreenshot": "financer/trintech-com/cadency/full.jpg"
+}

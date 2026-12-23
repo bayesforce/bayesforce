@@ -1,0 +1,60 @@
+{
+  "domain": "combinely.ai",
+  "workflows": [
+    "05-p2p",
+    "06-o2c",
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://www.combinely.ai"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://www.combinely.ai",
+  "page": "home",
+  "id": "combinely-ai",
+  "capturedAt": "2026-12-22T16:47:46.036Z",
+  "directory": "financer/combinely-ai/home",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://www.combinely.ai/",
+  "title": "Coco by Combinely — the AI coworker for accountants",
+  "heroHeading": "Accountants, meet your new coworker.",
+  "observations": {
+    "fontFamily": "Geist, \"Geist Fallback\"",
+    "bodySize": "16px",
+    "typeSizes": {
+      "16px": 50,
+      "14px": 44,
+      "12px": 22,
+      "76px": 1,
+      "18px": 12,
+      "15px": 22,
+      "12.5px": 10,
+      "50px": 2,
+      "54px": 1,
+      "30px": 3,
+      "46px": 3,
+      "11px": 5,
+      "36px": 1,
+      "48px": 1,
+      "28px": 4,
+      "44px": 1,
+      "17px": 1
+    },
+    "background": "lab(100 0 0)",
+    "height": 7868,
+    "visibleImages": 77,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 10
+  },
+  "heroScreenshot": "financer/combinely-ai/home/hero.jpg",
+  "fullScreenshot": "financer/combinely-ai/home/full.jpg"
+}

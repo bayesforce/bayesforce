@@ -1,0 +1,52 @@
+{
+  "domain": "docs.usedefinite.com",
+  "workflows": [
+    "07-r2r",
+    "08-fp-a"
+  ],
+  "urls": [
+    "https://docs.usedefinite.com",
+    "https://docs.usedefinite.com/getting-started"
+  ],
+  "products": [
+    "financer"
+  ],
+  "url": "https://docs.usedefinite.com/getting-started",
+  "page": "getting-started",
+  "id": "docs-usedefinite-com",
+  "capturedAt": "2026-12-22T16:49:28.704Z",
+  "directory": "financer/docs-usedefinite-com/getting-started",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "state": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://docs.usedefinite.com/getting-started",
+  "title": "What is Definite · Definite Documentation",
+  "heroHeading": "What is Definite",
+  "observations": {
+    "fontFamily": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+    "bodySize": "16px",
+    "typeSizes": {
+      "12px": 7,
+      "28px": 2,
+      "13px": 9,
+      "13.5px": 3,
+      "11px": 3,
+      "64px": 1,
+      "17px": 1,
+      "16px": 23,
+      "31.68px": 8,
+      "14px": 1
+    },
+    "background": "rgb(240, 235, 227)",
+    "height": 2694,
+    "visibleImages": 2,
+    "videos": 0,
+    "tabControls": 0,
+    "headingCount": 6
+  },
+  "heroScreenshot": "financer/docs-usedefinite-com/getting-started/hero.jpg",
+  "fullScreenshot": "financer/docs-usedefinite-com/getting-started/full.jpg"
+}
